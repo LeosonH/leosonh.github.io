@@ -147,7 +147,7 @@
       </div>
       <div class="header-text">
         <h1>WebBox — Element Editor</h1>
-        <p>Privacy Policy &middot; Last updated October 2026</p>
+        <p>Privacy Policy &middot; Last updated December 2026</p>
       </div>
     </div>
 
@@ -164,7 +164,7 @@
       <h2>Data We Collect</h2>
       <p>We collect no data. Specifically:</p>
       <ul>
-        <li>No browsing history or page content is recorded</li>
+        <li>No browsing history is recorded, and no page content is recorded beyond the edits you choose to save (see Local Storage below)</li>
         <li>No edits you make to page elements are transmitted — they are only stored on your device, and only for sites where you turn on &ldquo;Remember on this site&rdquo;</li>
         <li>No personal information is collected at any point</li>
         <li>No analytics, telemetry, or crash reporting is in place</li>
@@ -176,7 +176,8 @@
       <p>WebBox stores the following locally on your device using <code>chrome.storage.local</code>:</p>
       <ul>
         <li>Your <strong>mode preference</strong> (Simple or Advanced)</li>
-        <li>For sites where you turn on <strong>&ldquo;Remember on this site&rdquo;</strong> only: the edits you made on that site's pages and the page theme you chose, so they can be reapplied on your next visit</li>
+        <li>For sites where you turn on <strong>&ldquo;Remember on this site&rdquo;</strong> only: the site's address, the paths of the pages you edited on it, the edits themselves (style and attribute changes, and any text or HTML you entered), the position of each edited element on its page, and the page theme you chose — so they can be reapplied on your next visit</li>
+        <li>While Chrome is asking whether to grant access to a site, a temporary note of which site it is, removed as soon as you answer</li>
       </ul>
       <p>This data:</p>
       <ul>
@@ -184,6 +185,7 @@
         <li>Is never transmitted to any server</li>
         <li>Can be cleared for a site by turning &ldquo;Remember on this site&rdquo; off, or entirely by removing the extension</li>
       </ul>
+      <p>The export and Copy CSS buttons copy an element's or page's HTML, or an element's styles, to your clipboard — only when you click them, and nowhere else.</p>
     </div>
 
     <div class="section">
@@ -192,11 +194,11 @@
       <ul>
         <li>
           <span class="permission-name">activeTab</span>
-          Allows the extension to inject the editor into the current tab when you click the toolbar button. Access is granted only to the tab you are actively viewing, only when you invoke the extension.
+          Allows the extension to load the editor into the current tab when you click the toolbar button or press the keyboard shortcut. Access is granted only to the tab you are actively viewing, only when you invoke the extension.
         </li>
         <li>
           <span class="permission-name">scripting</span>
-          Required to inject the editor script and styles into the active tab. No scripts are loaded from external sources — all code is bundled within the extension package.
+          Loads the editor into the active tab when you invoke it, and — only for sites you chose to remember — sets the editor's code to load on that site so your saved edits and theme reappear. No scripts are loaded from external sources — all code is bundled within the extension package.
         </li>
         <li>
           <span class="permission-name">storage</span>
