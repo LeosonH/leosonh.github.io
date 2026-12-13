@@ -1,0 +1,237 @@
+-- Lion Coffee Co. (fictional) practice dataset, Jan 2024 - Jun 2026
+SELECT setseed(0.4242);
+
+CREATE TABLE products (
+  product_id   int PRIMARY KEY,
+  product_name text NOT NULL,
+  category     text NOT NULL,
+  unit_price   numeric(8,2) NOT NULL,
+  unit_cost    numeric(8,2) NOT NULL
+);
+INSERT INTO products VALUES
+ (1,'Pride House Blend 12oz','beans',15.00,5.10),(2,'Roar Dark Roast 12oz','beans',15.00,5.20),
+ (3,'Decaf Swiss Water 12oz','beans',17.00,6.30),(4,'Ethiopia Guji 12oz','beans',21.00,8.40),
+ (5,'Colombia Huila 12oz','beans',19.00,7.10),(6,'Guatemala Antigua 12oz','beans',19.00,7.00),
+ (7,'Kenya AA 12oz','beans',23.00,9.60),(8,'Mane Espresso 12oz','beans',16.00,5.50),
+ (9,'Savanna Cold Brew Blend 2lb','beans',34.00,12.80),(10,'Pride House Blend 5lb','beans',62.00,24.00),
+ (11,'Mane Espresso 5lb','beans',66.00,25.50),(12,'Seasonal Single Origin 12oz','beans',22.00,8.90),
+ (13,'Pour-over Dripper','equipment',32.00,11.00),(14,'Burr Grinder','equipment',149.00,82.00),
+ (15,'Gooseneck Kettle','equipment',68.00,31.00),(16,'French Press 34oz','equipment',39.00,14.50),
+ (17,'Paper Filters (100)','equipment',8.00,2.10),(18,'Digital Scale','equipment',29.00,12.40),
+ (19,'Lion Den Mug','merch',18.00,5.80),(20,'Travel Tumbler','merch',28.00,9.90),
+ (21,'Canvas Tote','merch',16.00,4.60),(22,'Gift Card $25','merch',25.00,25.00);
+
+CREATE TABLE customers (
+  customer_id         int PRIMARY KEY,
+  customer_name       text NOT NULL,
+  customer_type       text NOT NULL,      -- retail | wholesale
+  region              text NOT NULL,
+  acquisition_channel text NOT NULL,      -- organic | search | paid_social | referral | partner | direct_sales
+  signup_date         date NOT NULL
+);
+
+-- 7,000 retail customers
+INSERT INTO customers
+SELECT g,
+       (ARRAY['Ava','Ben','Chloe','Dev','Elena','Femi','Grace','Hiro','Isla','Jamal','Kira','Liam','Maya','Noah','Omar','Priya','Quinn','Rosa','Sam','Tara','Uma','Victor','Wen','Yusuf','Zoe'])[1+floor(random()*25)::int]
+         || ' ' || chr(65+floor(random()*26)::int) || '.',
+       'retail',
+       (ARRAY['Midwest','Northeast','South','West'])[1+floor(random()*4)::int],
+       CASE WHEN r < 0.27 THEN 'organic' WHEN r < 0.49 THEN 'search' WHEN r < 0.80 THEN 'paid_social'
+            WHEN r < 0.92 THEN 'referral' ELSE 'partner' END,
+       date '2024-01-01' + floor(power(random(),0.8) * (date '2026-06-30' - date '2024-01-01'))::int
+FROM (SELECT g, random() r FROM generate_series(1,7000) g) s;
+
+-- 40 wholesale accounts (cafes, offices, hotels)
+INSERT INTO customers
+SELECT 7000+g,
+       (ARRAY['Harbor Hotels Group','Copperline Offices','Bluebird Cafe','Northgate Bakery','Maple & Main Diner','Riverside Co-work',
+              'Juniper Books','Lantern Yoga','Sunday Market Deli','Prairie Hostel','Quarry Climbing Gym','Elm Street Cafe',
+              'Tidewater Inn','Granite Law LLP','Orchard Dental','Summit Fitness','Cedar Grill','Pine Hollow Cafe',
+              'Atlas Architects','Beacon Bistro','Union Barbers','Willow Creek B&B','Foundry Coworking','Marigold Florist',
+              'Kestrel Studios','Ironwood Brewing','Heron Pond Cafe','Mosaic Gallery','Garnet Hair Salon','Fable Bookshop',
+              'Pioneer Auto Care','Saffron Kitchen','Redwood Realty','Lighthouse Clinic','Coral Bay Cafe','Meadowlark School',
+              'Vista Hotel','Trailhead Outfitters','Nimbus Software','Oakline Dental'])[g],
+       'wholesale',
+       (ARRAY['Midwest','Northeast','South','West'])[1+floor(random()*4)::int],
+       'direct_sales',
+       date '2024-01-01' + floor(random()*400)::int
+FROM generate_series(1,40) g;
+UPDATE customers SET signup_date = date '2024-02-12' WHERE customer_id = 7001;
+UPDATE customers SET signup_date = date '2024-05-06' WHERE customer_id = 7002;
+
+-- ---------- raw orders ----------
+CREATE TEMP TABLE raw_orders (
+  seq serial, customer_id int, order_date date, sales_channel text, discount_code text, kind text
+);
+
+-- retail web orders: optional first order at signup, then monthly chances that fade after 6 months
+INSERT INTO raw_orders (customer_id, order_date, sales_channel, discount_code, kind)
+SELECT c.customer_id, c.signup_date, 'web',
+       CASE WHEN c.acquisition_channel='referral' AND random()<0.8 THEN 'FRIEND10'
+            WHEN c.acquisition_channel='paid_social' AND random()<0.6 THEN 'WELCOME15' END,
+       'first'
+FROM customers c
+WHERE c.customer_type='retail'
+  AND random() < CASE c.acquisition_channel WHEN 'paid_social' THEN 0.80 ELSE 0.90 END;
+
+INSERT INTO raw_orders (customer_id, order_date, sales_channel, discount_code, kind)
+SELECT c.customer_id, d, 'web', NULL, 'repeat'
+FROM customers c
+CROSS JOIN generate_series(0, 29) m
+CROSS JOIN LATERAL (SELECT c.signup_date + m*30 + 1 + floor(random()*29)::int AS d) x
+WHERE c.customer_type='retail'
+  AND d <= date '2026-06-30'
+  AND random() < (CASE c.acquisition_channel
+                    WHEN 'paid_social' THEN 0.075 WHEN 'search' THEN 0.20 WHEN 'organic' THEN 0.24
+                    WHEN 'referral' THEN 0.30 WHEN 'partner' THEN 0.27 END)
+                 * CASE WHEN m < 6 THEN 1.0 ELSE 0.55 END;
+
+-- ---------- subscriptions ----------
+CREATE TABLE subscriptions (
+  subscription_id int PRIMARY KEY,
+  customer_id     int NOT NULL REFERENCES customers,
+  plan            text NOT NULL,          -- monthly | biweekly
+  promo_code      text,                   -- HALFOFF = first box 50% off (Sep-Oct 2025 campaign)
+  started_at      date NOT NULL,
+  cancelled_at    date,
+  cancel_reason   text
+);
+
+CREATE TEMP TABLE raw_subs AS
+SELECT c.customer_id,
+       c.signup_date + 3 + floor(random()*60)::int AS started_at,
+       CASE WHEN random()<0.8 THEN 'monthly' ELSE 'biweekly' END AS plan,
+       random() AS r1, random() AS r2, random() AS r3
+FROM customers c
+WHERE c.customer_type='retail'
+  AND random() < CASE c.acquisition_channel WHEN 'paid_social' THEN 0.10 WHEN 'search' THEN 0.22
+                   WHEN 'organic' THEN 0.27 WHEN 'referral' THEN 0.33 WHEN 'partner' THEN 0.28 END;
+
+-- the HALFOFF campaign pulled in extra subscribers during Sep-Oct 2025
+INSERT INTO raw_subs
+SELECT c.customer_id, date '2025-09-01' + floor(random()*61)::int,
+       'monthly', random(), random(), random()
+FROM customers c
+WHERE c.customer_type='retail' AND c.signup_date < date '2025-09-01'
+  AND NOT EXISTS (SELECT 1 FROM raw_subs s WHERE s.customer_id=c.customer_id)
+  AND random() < 0.075;
+
+DELETE FROM raw_subs WHERE started_at > date '2026-06-25';
+
+CREATE TEMP TABLE subs2 AS
+SELECT row_number() OVER (ORDER BY started_at, customer_id)::int AS subscription_id,
+       customer_id, plan, started_at, r2, r3,
+       CASE WHEN started_at BETWEEN date '2025-09-01' AND date '2025-10-31' AND r1 < 0.85 THEN 'HALFOFF' END AS promo_code
+FROM raw_subs;
+
+-- lifetime in months: promo subscribers mostly leave once full price kicks in
+CREATE TEMP TABLE subs3 AS
+SELECT *,
+  CASE WHEN promo_code IS NOT NULL AND r2 < 0.58 THEN 1 + floor(r3*2)::int
+       ELSE 1 + floor(ln(greatest(r2,1e-9)) / ln(0.945))::int END AS life_months
+FROM subs2;
+
+INSERT INTO subscriptions
+SELECT subscription_id, customer_id, plan, promo_code, started_at,
+       CASE WHEN ce <= date '2026-06-30' THEN ce END,
+       CASE WHEN ce <= date '2026-06-30' THEN
+         CASE WHEN promo_code IS NOT NULL AND life_months <= 2 THEN
+                (ARRAY['too expensive','too expensive','too expensive','only wanted the discount','too much coffee'])[1+floor(r3*5)::int]
+              ELSE (ARRAY['too much coffee','moving','too expensive','quality','switched brands','other'])[1+floor(r3*6)::int]
+         END END
+FROM (SELECT *, (started_at + make_interval(months => life_months) - (floor(r3*10)::int * interval '1 day'))::date AS ce FROM subs3) z;
+
+-- subscription boxes while active
+INSERT INTO raw_orders (customer_id, order_date, sales_channel, discount_code, kind)
+SELECT s.customer_id, d::date, 'subscription',
+       CASE WHEN d::date = s.started_at THEN s.promo_code END,
+       CASE WHEN d::date = s.started_at AND s.promo_code IS NOT NULL THEN 'sub_promo' ELSE 'sub' END
+FROM subscriptions s
+CROSS JOIN LATERAL generate_series(s.started_at::timestamp,
+                                   least(coalesce(s.cancelled_at, date '2026-06-30'), date '2026-06-30')::timestamp,
+                                   CASE s.plan WHEN 'monthly' THEN interval '1 month' ELSE interval '14 days' END) d
+WHERE s.cancelled_at IS NULL OR d::date < s.cancelled_at;
+
+-- wholesale: weekly-ish reorders; the two largest accounts stop after March 2026
+INSERT INTO raw_orders (customer_id, order_date, sales_channel, discount_code, kind)
+SELECT c.customer_id, d::date + floor(random()*3)::int, 'wholesale', NULL,
+       CASE c.customer_id WHEN 7001 THEN 'ws_xl' WHEN 7002 THEN 'ws_l' ELSE 'ws' END
+FROM customers c
+CROSS JOIN LATERAL generate_series(c.signup_date::timestamp, timestamp '2026-06-26',
+     CASE WHEN c.customer_id IN (7001,7002) THEN interval '7 days' ELSE interval '14 days' END) d
+WHERE c.customer_type='wholesale'
+  AND NOT (c.customer_id = 7001 AND d >= timestamp '2026-03-28')
+  AND NOT (c.customer_id = 7002 AND d >= timestamp '2026-03-21')
+  AND random() < 0.9;
+
+-- ---------- final orders ----------
+CREATE TABLE orders (
+  order_id      int PRIMARY KEY,
+  customer_id   int NOT NULL REFERENCES customers,
+  order_date    date NOT NULL,
+  sales_channel text NOT NULL,            -- web | subscription | wholesale
+  discount_code text,
+  status        text NOT NULL             -- completed | refunded
+);
+CREATE TEMP TABLE ord_map AS
+SELECT row_number() OVER (ORDER BY order_date, seq)::int + 100000 AS order_id, r.*,
+       CASE WHEN r.sales_channel <> 'wholesale' AND random() < 0.03 THEN 'refunded' ELSE 'completed' END AS status
+FROM raw_orders r WHERE order_date <= date '2026-06-30';
+
+INSERT INTO orders SELECT order_id, customer_id, order_date, sales_channel, discount_code, status FROM ord_map;
+
+CREATE TABLE order_items (
+  order_item_id int PRIMARY KEY,
+  order_id      int NOT NULL REFERENCES orders,
+  product_id    int NOT NULL REFERENCES products,
+  quantity      int NOT NULL,
+  unit_price    numeric(8,2) NOT NULL     -- price actually charged per unit (after discounts)
+);
+
+CREATE TEMP TABLE raw_items AS
+-- web orders: 1-3 lines, mostly beans
+SELECT o.order_id, o.discount_code, i,
+       CASE WHEN random() < 0.84 THEN (ARRAY[1,2,3,4,5,6,7,8,12,1,2,8,9,10])[1+floor(random()*14)::int]
+            WHEN random() < 0.55 THEN (ARRAY[13,15,16,17,17,17,18,14])[1+floor(random()*8)::int]
+            ELSE 19 + floor(random()*4)::int END AS product_id,
+       CASE WHEN random() < 0.85 THEN 1 ELSE 2 END AS quantity, 1.0 AS price_factor
+FROM ord_map o CROSS JOIN LATERAL generate_series(1, 1 + floor(random()*1.6)::int) i
+WHERE o.kind IN ('first','repeat')
+UNION ALL
+-- subscription boxes: two bags of a rotating coffee
+SELECT o.order_id, o.discount_code, 1, (ARRAY[1,2,4,5,6,7,8,12])[1+floor(random()*8)::int], 2,
+       CASE WHEN o.kind='sub_promo' THEN 0.5 ELSE 0.9 END
+FROM ord_map o WHERE o.kind IN ('sub','sub_promo')
+UNION ALL
+-- wholesale: bulk 5lb bags at 70% of list
+SELECT o.order_id, NULL, i, (ARRAY[10,11,9])[i],
+       CASE o.kind WHEN 'ws_xl' THEN 28 + floor(random()*10)::int WHEN 'ws_l' THEN 14 + floor(random()*6)::int
+                   ELSE 3 + floor(random()*5)::int END,
+       0.7
+FROM ord_map o CROSS JOIN LATERAL generate_series(1, CASE WHEN o.kind='ws' THEN 1 + floor(random()*2)::int ELSE 3 END) i
+WHERE o.kind LIKE 'ws%';
+
+INSERT INTO order_items
+SELECT row_number() OVER (ORDER BY ri.order_id, ri.i)::int, ri.order_id, ri.product_id, ri.quantity,
+       round(p.unit_price * ri.price_factor
+             * CASE ri.discount_code WHEN 'FRIEND10' THEN 0.9 WHEN 'WELCOME15' THEN 0.85 ELSE 1 END, 2)
+FROM raw_items ri JOIN products p USING (product_id);
+
+-- ---------- marketing spend ----------
+CREATE TABLE marketing_spend (
+  month   date NOT NULL,                  -- first day of the month
+  channel text NOT NULL,                  -- search | paid_social | referral | partner
+  spend   numeric(10,2) NOT NULL,
+  PRIMARY KEY (month, channel)
+);
+INSERT INTO marketing_spend
+SELECT date_trunc('month', signup_date)::date, acquisition_channel,
+       round((count(*) * CASE acquisition_channel WHEN 'paid_social' THEN 22 WHEN 'search' THEN 55
+                          WHEN 'referral' THEN 32 WHEN 'partner' THEN 70 END * (0.85 + random()*0.3))::numeric, 2)
+FROM customers
+WHERE customer_type='retail' AND acquisition_channel <> 'organic'
+GROUP BY 1, 2;
+
+DROP TABLE raw_orders, raw_subs, subs2, subs3, ord_map, raw_items;
+ANALYZE;

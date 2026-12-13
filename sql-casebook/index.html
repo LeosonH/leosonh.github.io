@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lion Coffee SQL casebook</title>
+<meta name="claude:search" content="A PostgreSQL practice app for data science mentees. Learners work through four business scenarios at Lion Coffee Co., a fictional coffee roaster (a revenue miss, a promo's retention, marketing budget allocation and a slow support screen), write SQL against a real Postgres database running in the browser, and get each answer checked automatically. Like a SQL case-study workbook or interactive SQL tutorial, laid out as a clean editorial page with a query editor, results table, hints, solutions and memo prompts.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#e9eef1);--mute:light-dark(#555c61,#a3b0b8);--red:light-dark(#e3120b,#ff5a4e);--slate:light-dark(#2e6f8e,#83bcd8);--panel:light-dark(#e3ecf0,#18262e);--rule:light-dark(#cfd8dc,#2b3b44);--ok:light-dark(#1f7a4a,#6fd39d);--code:light-dark(#f6f8f9,#0b1216)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.88em}
+.wrap{max-width:1320px;margin:0 auto;padding:0 20px}
+button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:6px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--ink)}button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--slate);outline-offset:2px}
+button.pri{background:var(--red);border-color:var(--red);color:#fff;font-weight:600}button.pri:hover{filter:brightness(.92)}
+button:disabled{opacity:.45;cursor:default}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{border-bottom:1px solid var(--rule)}
+.tab{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:14px;padding:6px 12px}
+.head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;padding:22px 0 20px}
+.head h1{font-size:clamp(32px,4.4vw,50px);margin:12px 0 10px}
+.head p{margin:0;color:var(--mute);max-width:64ch}
+.stat{text-align:right;font-size:14px;color:var(--mute)}
+.stat b{display:block;font:600 34px/1 "Source Serif 4",Georgia,serif;color:var(--ink)}
+.bar{height:6px;background:var(--panel);margin-top:8px;width:220px;margin-left:auto}.bar i{display:block;height:100%;background:var(--red);width:0}
+#db{font-size:14px;margin-top:10px}#db.ready{color:var(--ok)}
+@media(max-width:700px){.head{grid-template-columns:1fr}.stat{text-align:left}.bar{margin-left:0}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <span class="tab">Lion Coffee Co.</span>
+    <div class="head">
+      <div>
+        <h1>SQL casebook</h1>
+        <p>Four business problems and one PostgreSQL database. Read the brief and query your way to the answer.</p>
+        <div id="db" role="status">Starting Postgres…</div>
+      </div>
+      <div class="stat"><b id="pdone">0 / 16</b>tasks solved<div class="bar"><i id="pbar"></i></div></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.about{background:var(--panel)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;padding-top:24px;padding-bottom:24px}
+.about h2{font-size:24px;margin-bottom:8px}
+.about p{margin:0 0 10px;max-width:68ch}
+.about .motto{font:600 18px/1.4 "Source Serif 4",Georgia,serif;color:var(--red);margin-top:4px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px;align-content:start}
+.facts b{display:block;font:600 28px/1.05 "Source Serif 4",Georgia,serif}
+.facts span{font-size:14px;color:var(--mute)}
+.who{grid-column:1/-1;font-size:14px;color:var(--mute);border-top:1px solid var(--rule);padding-top:10px}
+.who strong{color:var(--ink);font-weight:600}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="about" aria-label="About Lion Coffee Co.">
+  <div class="wrap">
+    <div>
+      <h2>About Lion Coffee Co.</h2>
+      <p>Bun King and Xavier Prince started Lion Coffee in 2019 with a secondhand drum roaster and a folding table at a Chicago farmers market. Bun ran the roaster and Xavier ran the line. The name comes from the two stone lions outside the Art Institute, where the pair used to meet their suppliers. Regulars began calling the stall "the Den", and the name stuck to the roastery they opened two years later.</p>
+      <p>The house style is bold roasts and very little fuss. Every bag carries a roast date and a hand-written tasting note, and the team will tell you plainly when a cheaper bag suits you better. In 2024 Lion launched its online shop and the Pride Box subscription, and began selling 5 lb bags wholesale to cafés, offices and hotels. Growth has been quick and the data is a bit messy, which is why there are four questions waiting below.</p>
+      <p class="motto">Roasted bold. Poured kind.</p>
+    </div>
+    <div class="facts">
+      <div><b>2019</b><span>founded in Chicago</span></div>
+      <div><b>22</b><span>products: beans, gear and merch</span></div>
+      <div><b>7,000</b><span>retail customers in four US regions</span></div>
+      <div><b>40</b><span>wholesale accounts</span></div>
+      <p class="who"><strong>Who you'll hear from:</strong> Dana Okafor (CFO), Marcus Lee (Head of Growth), Priya Natarajan (CMO), Jo Alvarez (Engineering Lead).</p>
+    </div>
+  </div>
+</section>
+
+<style>
+nav.cases{border-bottom:1px solid var(--rule);background:var(--bg)}
+nav.cases .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+nav.cases a{display:block;padding:14px 14px 12px;color:var(--ink);text-decoration:none;border-bottom:4px solid transparent;border-left:1px solid var(--rule)}
+nav.cases a:first-child{border-left:0}
+nav.cases a[aria-current]{border-bottom-color:var(--red)}
+nav.cases small{display:block;font-size:13px;color:var(--mute)}
+nav.cases span{font:600 18px/1.2 "Source Serif 4",Georgia,serif}
+@media(max-width:760px){nav.cases .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}nav.cases a:nth-child(3){border-left:0}nav.cases a{border-top:1px solid var(--rule)}}
+</style>
+<nav class="cases" aria-label="Scenarios"><div class="wrap" id="nav"></div></nav>
+
+<style>
+main.wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;padding-top:26px;padding-bottom:48px}
+@media(max-width:1000px){main.wrap{grid-template-columns:minmax(0,1fr)}}
+.from{font-size:14px;color:var(--mute);margin-bottom:6px}
+.brief{font:600 19px/1.45 "Source Serif 4",Georgia,serif;margin:0 0 16px;border-left:3px solid var(--red);padding-left:14px}
+.ctx{background:var(--panel);padding:12px 14px;font-size:15px;margin-bottom:8px}
+.skills{font-size:14px;color:var(--mute);margin:8px 0 22px}
+.steps{display:flex;flex-wrap:wrap;gap:6px;border-top:1px solid var(--rule);padding-top:16px;margin-bottom:16px}
+.steps button{min-width:44px;padding:0 12px}
+.steps button[aria-current]{border-color:var(--ink);border-width:2px;font-weight:600}
+.steps button.done{color:var(--ok)}
+.task h2{font-size:26px;margin-bottom:8px}
+.task p{margin:0 0 12px}
+.spec{border-top:1px solid var(--rule);font-size:15px}
+.spec div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px;padding:8px 0;border-bottom:1px solid var(--rule)}
+.spec dt,.spec .k{color:var(--mute)}
+.spec ol{margin:0;padding-left:1.2em}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.fb{padding:12px 14px;border-left:3px solid var(--mute);background:var(--panel);margin-bottom:12px;font-size:15px}
+.fb.ok{border-color:var(--ok)}.fb.no{border-color:var(--red)}
+.fb strong{display:block}
+.hints{margin:0 0 12px;padding-left:1.2em;font-size:15px}.hints li{margin-bottom:6px}
+.sol{background:var(--code);border:1px solid var(--rule);padding:12px;font:13.5px/1.5 "JetBrains Mono",ui-monospace,monospace;margin:0 0 8px;white-space:pre}
+.take{font:600 17px/1.45 "Source Serif 4",Georgia,serif;border-top:2px solid var(--ok);padding-top:10px;margin-top:4px}
+.memo textarea{min-height:200px;font:16px/1.55 Inter,system-ui,sans-serif}
+.model{font:17px/1.55 "Source Serif 4",Georgia,serif;font-weight:400;background:var(--panel);padding:14px 16px;margin-top:12px}
+.model b{font-family:Inter,system-ui,sans-serif;font-size:14px;display:block;margin-bottom:6px}
+</style>
+<main class="wrap">
+  <section id="left" aria-label="Scenario"></section>
+
+  <style>
+  .ed{border:1px solid var(--rule)}
+  .edbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px;border-bottom:1px solid var(--rule);background:var(--panel)}
+  .edbar .grow{flex:1;font-size:14px;color:var(--mute);padding-left:4px}
+  textarea{width:100%;display:block;border:0;resize:vertical;background:var(--code);color:var(--ink);padding:14px;font:15px/1.55 "JetBrains Mono",ui-monospace,monospace;tab-size:2;min-height:270px}
+  .res{margin-top:16px}
+  .meta{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--mute);margin-bottom:6px}
+  .err{color:var(--red);white-space:pre-wrap;font:14px/1.5 "JetBrains Mono",ui-monospace,monospace;padding:12px;border:1px solid var(--red)}
+  .grid{max-height:440px;overflow:auto;border:1px solid var(--rule)}
+  .grid table{border-collapse:collapse;width:100%;font:13.5px/1.4 "JetBrains Mono",ui-monospace,monospace}
+  .grid th,.grid td{padding:6px 10px;border-bottom:1px solid var(--rule);text-align:left;white-space:pre}
+  .grid th{position:sticky;top:0;background:var(--panel);font-family:Inter,system-ui,sans-serif;font-weight:600}
+  .grid td.n{text-align:right}.grid td.null{color:var(--mute)}
+  .empty{color:var(--mute);font-size:15px;padding:18px;border:1px dashed var(--rule)}
+  .schema{margin-top:22px;border-top:1px solid var(--rule)}
+  .schema h3{font-size:20px;margin:14px 0 8px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+  details{border-bottom:1px solid var(--rule)}
+  summary{cursor:pointer;padding:10px 0;font-weight:600;font-size:15px}
+  summary small{font-weight:400;color:var(--mute);margin-left:6px}
+  details p{margin:0 0 8px;font-size:14px;color:var(--mute)}
+  .cols{display:flex;flex-wrap:wrap;gap:4px 14px;padding-bottom:12px;font:13px/1.5 "JetBrains Mono",ui-monospace,monospace}
+  .cols i{font-style:normal;color:var(--mute)}
+  .note{font-size:13px;color:var(--mute);margin-top:14px}
+  </style>
+  <section aria-label="Query workspace">
+    <div class="ed">
+      <div class="edbar">
+        <span class="grow">Query editor · <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>Enter</kbd> runs</span>
+        <button id="run" class="pri" disabled>Run</button>
+        <button id="chk" disabled>Check answer</button>
+      </div>
+      <label for="sql" class="sr" style="position:absolute;left:-9999px">SQL</label>
+      <textarea id="sql" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>
+    </div>
+    <div class="res" id="res"><div class="empty">Results appear here. Try <code>SELECT * FROM customers LIMIT 10;</code></div></div>
+    <div class="schema">
+      <h3>Tables <button id="reset" disabled>Reset database</button></h3>
+      <div id="schema"><p class="note">Loading schema…</p></div>
+      <p class="note">Lion Coffee Co., its people and all data are fictional and generated for practice. Your work is saved in this browser only. If a query runs away, reload the page.</p>
+    </div>
+  </section>
+</main>
+
+<style>
+.credits{background:var(--panel);border-top:1px solid var(--rule)}
+.credits .wrap{padding-top:30px;padding-bottom:40px}.credits .wrap>*{max-width:860px}
+.credits h2{font-size:26px;margin-bottom:10px}
+.credits h3{font-size:19px;margin:26px 0 6px}
+.credits p{margin:0 0 10px;font-size:16px}
+.credits a{color:var(--slate);text-underline-offset:3px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 4px}
+.credits .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--ink);border-radius:6px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.credits .links a:hover{background:var(--ink);color:var(--bg)}
+.credits .links a:focus-visible{outline:3px solid var(--slate);outline-offset:2px}
+.faq{margin:14px 0 0;padding-left:1.2em}.faq li{margin-bottom:6px}
+html{scroll-padding-top:16px}
+</style>
+<footer class="credits" aria-label="About this casebook">
+  <div class="wrap">
+    <h2>About</h2>
+    <p>The Lion Coffee SQL casebook was made by <a href="https://www.linkedin.com/in/leoson-hoay/">Leoson Hoay</a>. I mentor people moving into data science and analytics, and I kept running into the same gap: there are plenty of places to drill SQL syntax, but very few where you start from a messy business question, work your way to an answer with real queries, and then have to say what it means. I hope this casebook gives people some of that practice.</p>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/leoson-hoay/">LinkedIn</a>
+      <a href="https://mentorcruise.com/mentor/leosonhoay/">MentorCruise</a>
+    </div>
+    <ul class="faq">
+      <li><a href="#security">You're running raw SQL! Can I break anything?</a></li>
+      <li><a href="#suggestions">I found a bug, or I have an idea for a new scenario.</a></li>
+      <li><a href="#tech">What technologies were used to build this?</a></li>
+      <li><a href="#data">Is any of this data real?</a></li>
+    </ul>
+
+    <h3 id="security">You're running raw SQL! Can I break anything?</h3>
+    <p>No. There is no server. The whole Postgres database runs inside your browser tab, and nothing you type is sent anywhere. If you drop a table or wreck the data, click Reset database (or reload the page) and you're back to a clean copy.</p>
+
+    <h3 id="suggestions">I found a bug, or I have an idea for a new scenario.</h3>
+    <p>Email me at <a href="mailto:leoson.public@gmail.com">leoson.public@gmail.com</a>, or send it my way on <a href="https://www.linkedin.com/in/leoson-hoay/">LinkedIn</a>. Answers that the checker rejects but you think are right are especially useful, as are business questions you've faced at work that would make a good case.</p>
+
+    <h3 id="tech">What technologies were used to build this?</h3>
+    <p>The database is <a href="https://pglite.dev/">PGlite</a>, which is PostgreSQL compiled to WebAssembly, so you are running real Postgres and not an imitation. The page itself is plain HTML and JavaScript. The Lion Coffee dataset is generated by a SQL script with a fixed random seed, so everyone gets exactly the same numbers. Your answers are checked by running a reference query and comparing the two results row by row.</p>
+
+    <h3 id="data">Is any of this data real?</h3>
+    <p>No. Lion Coffee Co., its founders, staff and customers are all fictional, and every number was generated for practice. The patterns in the data were planted on purpose so that each scenario has a clear answer to find.</p>
+  </div>
+</footer>
+
+<script type="module">
+import { PGlite } from './pglite/index.js';
+import { SCENARIOS, TABLES } from './cases.js';
+import { checkTask, norm } from './check.js';
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const KEY = 'lion-casebook-v1';
+let S = { solved: {}, drafts: {}, memos: {}, at: {} };
+try { S = Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+
+let db = null, mods = null, seed = '', last = null, ui = { hints: 0, sol: false, fb: null, model: false };
+let sc = SCENARIOS.find((s) => '#' + s.id === location.hash) || SCENARIOS[0];
+let step = S.at[sc.id] ?? 0;   // 0..3 tasks, 4 memo
+const allTasks = SCENARIOS.flatMap((s) => s.tasks);
+
+/* ---------- loading Postgres with real progress ---------- */
+async function fetchBytes(url, onBytes) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(url + ' ' + r.status);
+  const reader = r.body.getReader(); const parts = []; let n = 0;
+  for (;;) { const { done, value } = await reader.read(); if (done) break; parts.push(value); n += value.length; onBytes(value.length); }
+  const out = new Uint8Array(n); let o = 0; for (const p of parts) { out.set(p, o); o += p.length; }
+  return out;
+}
+async function boot() {
+  const status = $('db'); let got = 0; const total = 12.27e6;
+  const tick = (k) => { got += k; status.textContent = `Downloading Postgres… ${Math.min(99, Math.round(100 * got / total))}% (${(got / 1e6).toFixed(1)} of ~12 MB, first visit only)`; };
+  if (!mods) {
+    const [w, i, d, sq] = await Promise.all([
+      fetchBytes('./pglite/pglite.wasm', tick), fetchBytes('./pglite/initdb.wasm', tick),
+      fetchBytes('./pglite/pglite-data.gz.b64.txt', tick), fetch('./seed.txt').then((r) => { if (!r.ok) throw new Error('seed ' + r.status); return r.text(); })]);
+    status.textContent = 'Compiling Postgres…';
+    const gz = Uint8Array.from(atob(new TextDecoder().decode(d)), (c) => c.charCodeAt(0));
+    const data = await new Response(new Blob([gz]).stream().pipeThrough(new DecompressionStream('gzip'))).blob();
+    mods = { pg: await WebAssembly.compile(w), init: await WebAssembly.compile(i), data };
+    seed = sq;
+  }
+  status.textContent = 'Loading the Lion Coffee data (7,000 customers, ~37,000 orders)…';
+  db = await PGlite.create({ pgliteWasmModule: mods.pg, initdbWasmModule: mods.init, fsBundle: mods.data });
+  await db.exec(seed);
+  const v = (await db.query('SHOW server_version')).rows[0].server_version;
+  status.className = 'ready';
+  status.textContent = `PostgreSQL ${v.split(' ')[0]} is running in this tab. Your changes stay until you reset.`;
+  ['run', 'chk', 'reset'].forEach((id) => ($(id).disabled = false));
+  drawSchema(); drawLeft();
+}
+
+/* ---------- running SQL ---------- */
+async function run(sql) {
+  sql = sql ?? $('sql').value;
+  if (!db || !sql.trim()) return null;
+  const t = performance.now();
+  try {
+    const res = await db.exec(sql);
+    const ms = performance.now() - t;
+    const lastRows = [...res].reverse().find((r) => r.fields && r.fields.length);
+    last = lastRows || null;
+    drawResult(lastRows, res, ms);
+    if (/\b(create|drop|alter)\b/i.test(sql)) drawSchema();
+    return { ok: true };
+  } catch (e) {
+    last = null;
+    $('res').innerHTML = `<div class="err">${esc(e.message)}${e.hint ? '\nHint: ' + esc(e.hint) : ''}${e.position ? '\n(at character ' + esc(e.position) + ')' : ''}</div>`;
+    return { ok: false, err: e };
+  }
+}
+function cell(v) {
+  if (v === null || v === undefined) return '<td class="null">NULL</td>';
+  const n = norm(v);
+  if (typeof n === 'number') return `<td class="n">${esc(typeof v === 'string' ? v : n)}</td>`;
+  if (typeof v === 'object' && !(v instanceof Date)) return `<td>${esc(JSON.stringify(v))}</td>`;
+  return `<td>${esc(n)}</td>`;
+}
+function drawResult(r, all, ms) {
+  const time = ms < 1000 ? `${ms.toFixed(0)} ms` : `${(ms / 1000).toFixed(2)} s`;
+  if (!r) {
+    const n = all.length, aff = all.reduce((a, x) => a + (x.affectedRows || 0), 0);
+    $('res').innerHTML = `<div class="meta"><span>${n} statement${n === 1 ? '' : 's'} ran${aff ? `, ${aff} row${aff === 1 ? '' : 's'} affected` : ''}. No rows to show.</span><span>${time}</span></div>`;
+    return;
+  }
+  const cap = 300, rows = r.rows.slice(0, cap);
+  $('res').innerHTML = `<div class="meta"><span>${r.rows.length.toLocaleString()} row${r.rows.length === 1 ? '' : 's'}${r.rows.length > cap ? ` · showing first ${cap}` : ''}</span><span>${time}</span></div>
+  <div class="grid"><table><thead><tr>${r.fields.map((f) => `<th>${esc(f.name)}</th>`).join('')}</tr></thead>
+  <tbody>${rows.map((row) => `<tr>${r.fields.map((f) => cell(row[f.name])).join('')}</tr>`).join('')}</tbody></table></div>`;
+}
+async function drawSchema() {
+  if (!db) return;
+  const cols = (await db.query(`SELECT table_name, column_name, data_type FROM information_schema.columns
+     WHERE table_schema = 'public' ORDER BY table_name, ordinal_position`)).rows;
+  const counts = {};
+  for (const t of Object.keys(TABLES)) { try { counts[t] = (await db.query(`SELECT count(*)::int n FROM ${t}`)).rows[0].n; } catch (e) {} }
+  const names = [...new Set(cols.map((c) => c.table_name))];
+  const short = (t) => t.replace('character varying', 'varchar').replace('timestamp without time zone', 'timestamp');
+  $('schema').innerHTML = names.map((t) => `<details><summary>${esc(t)}<small>${counts[t] != null ? counts[t].toLocaleString() + ' rows' : 'your object'}</small></summary>
+    ${TABLES[t] ? `<p>${esc(TABLES[t])}</p>` : ''}<div class="cols">${cols.filter((c) => c.table_name === t).map((c) => `<span>${esc(c.column_name)} <i>${esc(short(c.data_type))}</i></span>`).join('')}</div></details>`).join('');
+}
+
+/* ---------- drawing the scenario ---------- */
+const solvedIn = (s) => s.tasks.filter((t) => S.solved[t.id]).length;
+function drawNav() {
+  $('nav').innerHTML = SCENARIOS.map((s) => `<a href="#${s.id}" ${s === sc ? 'aria-current="page"' : ''}><small>${esc(s.level)} · ${solvedIn(s)}/4 solved</small><span>${esc(s.title)}</span></a>`).join('');
+  const n = allTasks.filter((t) => S.solved[t.id]).length;
+  $('pdone').textContent = `${n} / ${allTasks.length}`;
+  $('pbar').style.width = (100 * n / allTasks.length) + '%';
+}
+function drawLeft() {
+  const t = sc.tasks[step];
+  const steps = sc.tasks.map((x, i) => `<button data-step="${i}" ${i === step ? 'aria-current="step"' : ''} class="${S.solved[x.id] ? 'done' : ''}" aria-label="Task ${i + 1}${S.solved[x.id] ? ', solved' : ''}">${S.solved[x.id] ? '✓ ' : ''}${i + 1}</button>`).join('')
+    + `<button data-step="4" ${step === 4 ? 'aria-current="step"' : ''}>Memo</button>`;
+  let body;
+  if (step < 4) {
+    const fb = ui.fb ? `<div class="fb ${ui.fb.ok ? 'ok' : 'no'}" role="status"><strong>${ui.fb.ok ? 'Correct.' : 'Not yet.'}</strong>${esc(ui.fb.msg)}</div>` : '';
+    body = `<div class="task">
+      <h2>${step + 1}. ${esc(t.title)}</h2>
+      <p>${esc(t.ask)}</p>
+      <div class="spec">
+        <div><span class="k">Columns</span><ol>${t.columns.map((c) => `<li><code>${esc(c)}</code></li>`).join('')}</ol></div>
+        <div><span class="k">Order by</span><span>${esc(t.order)}</span></div>
+      </div>
+      <div class="acts">
+        <button id="chk2" class="pri" ${db ? '' : 'disabled'}>Check answer</button>
+        <button id="hint" ${ui.hints >= t.hints.length ? 'disabled' : ''}>${ui.hints ? 'Another hint' : 'Hint'} (${ui.hints}/${t.hints.length})</button>
+        <button id="showsol">${ui.sol ? 'Hide solution' : 'Show solution'}</button>
+      </div>
+      ${fb}
+      ${ui.hints ? `<ol class="hints">${t.hints.slice(0, ui.hints).map((h) => `<li>${esc(h)}</li>`).join('')}</ol>` : ''}
+      ${ui.sol ? `<pre class="sol">${esc(t.solution)}</pre><div class="acts" style="margin-top:0"><button id="usesol">Copy into editor</button></div>` : ''}
+      ${S.solved[t.id] ? `<p class="take">${esc(t.takeaway)}</p>` : ''}
+    </div>`;
+  } else {
+    const m = sc.memo;
+    body = `<div class="task memo">
+      <h2>Memo to ${esc(sc.from.split(',')[0])}</h2>
+      <p>${esc(m.prompt)}</p>
+      <label for="memo" style="position:absolute;left:-9999px">Your memo</label>
+      <textarea id="memo" placeholder="Write it the way you'd send it, with numbers from your queries.">${esc(S.memos[sc.id] || '')}</textarea>
+      <div class="acts"><button id="showmodel">${ui.model ? 'Hide model answer' : 'Compare with a model answer'}</button></div>
+      ${ui.model ? `<div class="model"><b>One good answer</b>${esc(m.model)}</div>` : ''}
+    </div>`;
+  }
+  $('left').innerHTML = `<div class="from">From ${esc(sc.from)}</div>
+    <p class="brief">${esc(sc.brief)}</p>
+    <div class="ctx">${esc(sc.context)}</div>
+    <div class="skills">Practices: ${sc.skills.map(esc).join(' · ')}</div>
+    <div class="steps" role="group" aria-label="Tasks">${steps}</div>${body}`;
+}
+function loadDraft() {
+  const id = step < 4 ? sc.tasks[step].id : null;
+  $('sql').value = (id && S.drafts[id]) || (id ? `-- ${sc.tasks[step].title}\n` : $('sql').value);
+}
+function go(s, st) {
+  if (s) sc = s;
+  step = st ?? S.at[sc.id] ?? 0;
+  S.at[sc.id] = step; save();
+  ui = { hints: 0, sol: false, fb: null, model: false };
+  drawNav(); drawLeft(); loadDraft();
+}
+
+/* ---------- events ---------- */
+$('left').addEventListener('click', async (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.step) return go(null, +b.dataset.step);
+  const t = sc.tasks[step];
+  if (b.id === 'hint') { ui.hints = Math.min(t.hints.length, ui.hints + 1); drawLeft(); }
+  if (b.id === 'showsol') { ui.sol = !ui.sol; drawLeft(); }
+  if (b.id === 'usesol') { $('sql').value = t.solution; S.drafts[t.id] = t.solution; save(); $('sql').focus(); }
+  if (b.id === 'showmodel') { ui.model = !ui.model; drawLeft(); }
+  if (b.id === 'chk2') check();
+});
+$('left').addEventListener('input', (e) => { if (e.target.id === 'memo') { S.memos[sc.id] = e.target.value; save(); } });
+async function check() {
+  if (!db || step > 3) return;
+  const t = sc.tasks[step];
+  const r = await run();
+  if (!r) { ui.fb = { ok: false, msg: 'Write a query in the editor first.' }; drawLeft(); return; }
+  if (!r.ok && !t.check) { ui.fb = { ok: false, msg: 'Your query raised an error. Fix it, then check again.' }; drawLeft(); return; }
+  try { ui.fb = await checkTask(db, t, last); } catch (err) { ui.fb = { ok: false, msg: err.message }; }
+  if (ui.fb.ok && !S.solved[t.id]) { S.solved[t.id] = true; save(); drawNav(); }
+  drawLeft();
+}
+$('run').onclick = () => run();
+$('chk').onclick = check;
+$('sql').addEventListener('keydown', (e) => {
+  if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') { e.preventDefault(); run(); }
+  if (e.key === 'Tab' && !e.shiftKey) { e.preventDefault(); const el = e.target, a = el.selectionStart; el.setRangeText('  ', a, el.selectionEnd, 'end'); }
+});
+$('sql').addEventListener('input', () => { if (step < 4) { S.drafts[sc.tasks[step].id] = $('sql').value; save(); } });
+$('reset').onclick = async () => {
+  $('reset').disabled = $('run').disabled = $('chk').disabled = true;
+  $('db').className = ''; $('db').textContent = 'Resetting…';
+  try { await db.close(); } catch (e) {}
+  await boot();
+  $('res').innerHTML = '<div class="empty">Fresh database loaded. Any indexes and views you made are gone.</div>';
+};
+addEventListener('hashchange', () => { const s = SCENARIOS.find((x) => '#' + x.id === location.hash); if (s && s !== sc) go(s); });
+
+go(sc, step);
+boot().catch((e) => { $('db').textContent = 'Postgres could not start here: ' + e.message; $('db').style.color = 'var(--red)'; });
+</script>
+</body>
+</html>
