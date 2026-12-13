@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lion Coffee SQL casebook</title>
+<title>Lion Coffee SQL Casebook</title>
 <meta name="claude:search" content="A PostgreSQL practice app for data science mentees. Learners work through four business scenarios at Lion Coffee Co., a fictional coffee roaster (a revenue miss, a promo's retention, marketing budget allocation and a slow support screen), write SQL against a real Postgres database running in the browser, and get each answer checked automatically. Like a SQL case-study workbook or interactive SQL tutorial, laid out as a clean editorial page with a query editor, results table, hints, solutions and memo prompts.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,11 +42,11 @@ button:disabled{opacity:.45;cursor:default}
     <span class="tab">Lion Coffee Co.</span>
     <div class="head">
       <div>
-        <h1>SQL casebook</h1>
+        <h1>SQL Casebook</h1>
         <p>Four business problems and one PostgreSQL database. Read the brief and query your way to the answer.</p>
         <div id="db" role="status">Starting Postgres…</div>
       </div>
-      <div class="stat"><b id="pdone">0 / 16</b>tasks solved<div class="bar"><i id="pbar"></i></div></div>
+      <div class="stat"><b id="pdone">0 / 16</b>tasks solved<div class="bar"><i id="pbar"></i></div><button id="xbtn" class="xbtn">Export progress</button></div>
     </div>
   </div>
 </header>
@@ -185,7 +185,7 @@ html{scroll-padding-top:16px}
 <footer class="credits" aria-label="About this casebook">
   <div class="wrap">
     <h2>About</h2>
-    <p>The Lion Coffee SQL casebook was made by <a href="https://www.linkedin.com/in/leoson-hoay/">Leoson Hoay</a>. I mentor people moving into data science and analytics, and I kept running into the same gap: there are plenty of places to drill SQL syntax, but very few where you start from a messy business question, work your way to an answer with real queries, and then have to say what it means. I hope this casebook gives people some of that practice.</p>
+    <p>The Lion Coffee SQL Casebook was made by <a href="https://www.linkedin.com/in/leoson-hoay/">Leoson Hoay</a>. I mentor people moving into data science and analytics, and I kept running into the same gap: there are plenty of places to drill SQL syntax, but very few where you start from a messy business question, work your way to an answer with real queries, and then have to say what it means. I hope this casebook gives people some of that practice.</p>
     <div class="links">
       <a href="https://www.linkedin.com/in/leoson-hoay/">LinkedIn</a>
       <a href="https://mentorcruise.com/mentor/leosonhoay/">MentorCruise</a>
@@ -210,6 +210,31 @@ html{scroll-padding-top:16px}
     <p>No. Lion Coffee Co., its founders, staff and customers are all fictional, and every number was generated for practice. The patterns in the data were planted on purpose so that each scenario has a clear answer to find.</p>
   </div>
 </footer>
+
+
+<style>
+.xbtn{margin-top:12px;min-height:40px;font-size:14px}
+dialog{border:1px solid var(--rule);border-radius:8px;padding:0;width:min(640px,calc(100vw - 24px));background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+.dlg{padding:22px}
+.dlg h2{font-size:24px;margin-bottom:6px}
+.dlg h3{font-size:18px;margin:20px 0 6px}
+.dlg p{margin:0 0 10px;font-size:15px;color:var(--mute)}
+.dlg textarea{min-height:120px;font-size:13px;border:1px solid var(--rule)}
+.dlg .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.dlg .msg{font-size:14px}.dlg .msg.ok{color:var(--ok)}.dlg .msg.no{color:var(--red)}
+.dlg .close{float:right}
+</style>
+<dialog id="xdlg" aria-labelledby="xtitle">
+  <div class="dlg">
+    <button class="close" id="xclose" aria-label="Close">Close</button>
+    <h2 id="xtitle">Export your progress</h2>
+    <p>Your queries, what they return, which tasks you've solved, and your memos, as plain text. Copy it and send it to your mentor. Your progress itself stays saved in this browser.</p>
+        <label for="xout" style="position:absolute;left:-9999px">Exported progress</label>
+    <textarea id="xout" readonly style="min-height:340px;white-space:pre;overflow-wrap:normal;overflow-x:auto"></textarea>
+    <div class="row"><button id="xcopy" class="pri">Copy</button><span class="msg" id="xcmsg" role="status"></span></div>
+  </div>
+</dialog>
 
 <script type="module">
 import { PGlite } from './pglite/index.js';
@@ -365,11 +390,69 @@ function loadDraft() {
 }
 function go(s, st) {
   if (s) sc = s;
-  step = st ?? S.at[sc.id] ?? 0;
+  step = Math.min(4, Math.max(0, Math.round(+(st ?? S.at[sc.id] ?? 0)) || 0));
   S.at[sc.id] = step; save();
   ui = { hints: 0, sol: false, fb: null, model: false };
   drawNav(); drawLeft(); loadDraft();
 }
+
+
+/* ---------- export (plain text) ---------- */
+const realSql = (q) => q && q.replace(/--.*$/gm, '').replace(/\/\*[\s\S]*?\*\//g, '').trim();
+function textTable(r, max = 10) {
+  const cols = r.fields.map((f) => f.name);
+  const val = (v) => { if (v === null || v === undefined) return 'NULL'; const n = norm(v); const t = typeof v === 'object' && !(v instanceof Date) ? JSON.stringify(v) : String(typeof v === 'string' ? v : n); return t.length > 40 ? t.slice(0, 39) + '…' : t; };
+  const rows = r.rows.slice(0, max).map((row) => cols.map((c) => val(row[c])));
+  const w = cols.map((c, i) => Math.max(c.length, ...rows.map((x) => x[i].length)));
+  const line = (cells) => cells.map((c, i) => c.padEnd(w[i])).join(' | ').trimEnd();
+  return [line(cols), w.map((x) => '-'.repeat(x)).join('-+-'), ...rows.map(line)].join('\n');
+}
+async function runForExport(q) {
+  // run inside a transaction and roll it back, so exporting never changes the database
+  let out;
+  try {
+    await db.transaction(async (tx) => {
+      const res = await tx.exec(q);
+      const r = [...res].reverse().find((x) => x.fields && x.fields.length);
+      if (!r) out = 'Ran without returning rows.';
+      else out = `${r.rows.length} row${r.rows.length === 1 ? '' : 's'}${r.rows.length > 10 ? ', first 10 shown' : ''}:\n` + textTable(r);
+      throw { rollback: true };
+    });
+  } catch (e) { if (!e || !e.rollback) out = 'Error: ' + (e && e.message ? e.message : String(e)); }
+  return out;
+}
+async function exportText() {
+  const total = allTasks.filter((t) => S.solved[t.id]).length;
+  const rule = '='.repeat(64), thin = '-'.repeat(64);
+  const L = ['LION COFFEE SQL CASEBOOK: PROGRESS EXPORT',
+    `Exported ${new Date().toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' })}`,
+    `Solved ${total} of ${allTasks.length} tasks`];
+  if (!db) L.push('(Postgres was still loading, so query results are not included.)');
+  for (const [i, s] of SCENARIOS.entries()) {
+    L.push('', rule, `SCENARIO ${i + 1}: ${s.title.toUpperCase()}  (${solvedIn(s)}/${s.tasks.length} solved)`, rule);
+    for (const [j, t] of s.tasks.entries()) {
+      const q = S.drafts[t.id];
+      const status = S.solved[t.id] ? 'SOLVED' : realSql(q) ? 'NOT SOLVED YET' : 'NOT STARTED';
+      L.push('', `Task ${j + 1}. ${t.title}  [${status}]`, thin);
+      if (!realSql(q)) { L.push('(no query written)'); continue; }
+      L.push('Query:', q.trim(), '');
+      L.push('Result:', t.check ? '(This task changes the database, so it is not re-run for the export.)' : db ? await runForExport(q) : '(not run)');
+    }
+    L.push('', `Memo to ${s.from.split(',')[0]}:`, thin, (S.memos[s.id] || '').trim() || '(no memo written)');
+  }
+  return L.join('\n');
+}
+$('xbtn').onclick = async () => {
+  $('xcmsg').textContent = ''; $('xout').value = 'Preparing your export…';
+  $('xdlg').showModal();
+  $('xout').value = await exportText();
+};
+$('xclose').onclick = () => $('xdlg').close();
+$('xcopy').onclick = async () => {
+  const m = $('xcmsg');
+  try { await navigator.clipboard.writeText($('xout').value); m.className = 'msg ok'; m.textContent = 'Copied.'; }
+  catch (e) { $('xout').select(); m.className = 'msg'; m.textContent = 'Copy was blocked here. The text is selected, so press Ctrl+C (⌘+C on a Mac).'; }
+};
 
 /* ---------- events ---------- */
 $('left').addEventListener('click', async (e) => {

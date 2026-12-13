@@ -1,8 +1,12 @@
-# Lion Coffee SQL casebook
+# Lion Coffee SQL Casebook
 
 A PostgreSQL practice app for data science mentees. Four business scenarios, 16 auto-checked SQL tasks, and a memo to write for each scenario. Postgres 19 (PGlite) runs entirely in the learner's browser, so there's no server or database to run.
 
 Made by Leoson Hoay. [LinkedIn](https://www.linkedin.com/in/leoson-hoay/) · [MentorCruise](https://mentorcruise.com/mentor/leosonhoay/)
+
+## Progress
+
+Progress (solved tasks, queries, memos) is saved in each learner's browser. "Export progress" in the header produces a plain-text report of every query, what it returns (first 10 rows), which tasks are solved, and the memos. Learners copy it and send it to their mentor. Exporting runs queries inside a rolled-back transaction, so it never changes the database.
 
 ## Host it
 
