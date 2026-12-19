@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lion Coffee Python Casebook</title>
+<meta name="claude:search" content="A Python and pandas practice app for data science mentees. Learners fix nine broken analyses at Lion Coffee Co., a fictional coffee roaster: pandas wrangling bugs, flawed A/B test analyses and misleading matplotlib charts. Each snippet runs without an error but gives the wrong answer, and real Python runs in the browser so each fix is checked automatically. Like a debugging workbook or code review exercise set, laid out as a clean editorial page with a code editor, output panel, hints and solutions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#e9eef1);--mute:light-dark(#555c61,#a3b0b8);--red:light-dark(#e3120b,#ff5a4e);--slate:light-dark(#2e6f8e,#83bcd8);--panel:light-dark(#e3ecf0,#18262e);--rule:light-dark(#cfd8dc,#2b3b44);--ok:light-dark(#1f7a4a,#6fd39d);--warn:light-dark(#8a5a00,#f0c46a);--code:light-dark(#f6f8f9,#0b1216)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.88em}
+.wrap{max-width:1320px;margin:0 auto;padding:0 20px}
+button{font:inherit;font-size:15px;min-height:44px;padding:0 16px;border-radius:6px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--ink)}button:focus-visible,textarea:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--slate);outline-offset:2px}
+button.pri{background:var(--red);border-color:var(--red);color:#fff;font-weight:600}button.pri:hover{filter:brightness(.92)}
+button:disabled{opacity:.45;cursor:default}
+.sr{position:absolute;left:-9999px}
+html{scroll-padding-top:16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{border-bottom:1px solid var(--rule)}
+.tab{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:14px;padding:6px 12px}
+.head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end;padding:22px 0 20px}
+.head h1{font-size:clamp(32px,4.4vw,50px);margin:12px 0 10px}
+.head p{margin:0;color:var(--mute);max-width:64ch}
+.stat{text-align:right;font-size:14px;color:var(--mute)}
+.stat b{display:block;font:600 34px/1 "Source Serif 4",Georgia,serif;color:var(--ink)}
+.bar{height:6px;background:var(--panel);margin-top:8px;width:220px;margin-left:auto}.bar i{display:block;height:100%;background:var(--red);width:0}
+.xbtn{margin-top:12px;min-height:40px;font-size:14px}
+#py{font-size:14px;margin-top:10px}#py.ready{color:var(--ok)}#py.bad{color:var(--red)}
+@media(max-width:700px){.head{grid-template-columns:1fr}.stat{text-align:left}.bar{margin-left:0}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <span class="tab">Lion Coffee Co.</span>
+    <div class="head">
+      <div>
+        <h1>Python Casebook</h1>
+        <p>Nine broken analyses from Lion Coffee’s notebooks: three pandas notebooks, three A/B tests and three charts. Each one runs without an error and still gets the answer wrong. Find the bug, fix it, and check your result.</p>
+        <div id="py" role="status">Starting Python…</div>
+      </div>
+      <div class="stat"><b id="pdone">0 / 9</b>notebooks fixed<div class="bar"><i id="pbar"></i></div><button id="xbtn" class="xbtn">Export progress</button></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.about{background:var(--panel)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;padding-top:24px;padding-bottom:24px}
+.about h2{font-size:24px;margin-bottom:8px}
+.about p{margin:0 0 10px;max-width:68ch}
+.about .motto{font:600 18px/1.4 "Source Serif 4",Georgia,serif;color:var(--red);margin-top:4px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px;align-content:start}
+.facts b{display:block;font:600 28px/1.05 "Source Serif 4",Georgia,serif}
+.facts span{font-size:14px;color:var(--mute)}
+.who{grid-column:1/-1;font-size:14px;color:var(--mute);border-top:1px solid var(--rule);padding-top:10px}
+.who strong{color:var(--ink);font-weight:600}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="about" aria-label="About Lion Coffee Co.">
+  <div class="wrap">
+    <div>
+      <h2>About Lion Coffee Co.</h2>
+      <p>Bun King and Xavier Prince started Lion Coffee in 2019 with a secondhand drum roaster and a folding table at a Chicago farmers market. Bun ran the roaster and Xavier ran the line. The name comes from the two stone lions outside the Art Institute, where the pair used to meet their suppliers. Regulars began calling the stall "the Den", and the name stuck to the roastery they opened two years later.</p>
+      <p>The house style is bold roasts and very little fuss. Every bag carries a roast date and a hand-written tasting note, and the team will tell you plainly when a cheaper bag suits you better. In 2024 Lion launched its online shop and the Pride Box subscription, and began selling 5 lb bags wholesale to cafés, offices and hotels. Growth has been quick and the analysis has been rushed, which is why there are nine broken notebooks waiting below.</p>
+      <p class="motto">Roasted bold. Poured kind.</p>
+    </div>
+    <div class="facts">
+      <div><b>2019</b><span>founded in Chicago</span></div>
+      <div><b>22</b><span>products: beans, gear and merch</span></div>
+      <div><b>7,000</b><span>retail customers in four US regions</span></div>
+      <div><b>40</b><span>wholesale accounts</span></div>
+      <p class="who"><strong>Who you'll hear from:</strong> Dana Okafor (CFO), Marcus Lee (Head of Growth), Priya Natarajan (CMO), Jo Alvarez (Engineering Lead).</p>
+    </div>
+  </div>
+</section>
+
+<style>
+nav.cases{border-bottom:1px solid var(--rule);background:var(--bg)}
+nav.cases .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+nav.cases a{display:block;padding:14px 14px 12px;color:var(--ink);text-decoration:none;border-bottom:4px solid transparent;border-left:1px solid var(--rule)}
+nav.cases a:first-child{border-left:0}
+nav.cases a[aria-current]{border-bottom-color:var(--red)}
+nav.cases small{display:block;font-size:13px;color:var(--mute)}
+nav.cases span{font:600 18px/1.2 "Source Serif 4",Georgia,serif}
+@media(max-width:700px){nav.cases .wrap{grid-template-columns:minmax(0,1fr)}nav.cases a{border-left:0;border-top:1px solid var(--rule)}}
+</style>
+<nav class="cases" aria-label="Sections"><div class="wrap" id="nav"></div></nav>
+
+<style>
+main.wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px;padding-top:26px;padding-bottom:48px}
+@media(max-width:1000px){main.wrap{grid-template-columns:minmax(0,1fr)}}
+.from{font-size:14px;color:var(--mute);margin-bottom:6px}
+.brief{font:600 19px/1.45 "Source Serif 4",Georgia,serif;margin:0 0 20px;border-left:3px solid var(--red);padding-left:14px}
+.steps{display:flex;flex-wrap:wrap;gap:6px;border-top:1px solid var(--rule);padding-top:16px;margin-bottom:16px}
+.steps button{min-width:44px;padding:0 12px}
+.steps button[aria-current]{border-color:var(--ink);border-width:2px;font-weight:600}
+.steps button.done{color:var(--ok)}
+.task h2{font-size:26px;margin-bottom:12px}
+.claim{background:var(--panel);padding:12px 14px;margin:0 0 12px;font-size:15px}
+.claim b{display:block;font-size:13px;color:var(--mute);font-weight:600;margin-bottom:2px}
+.task p{margin:0 0 12px}
+.spec{border-top:1px solid var(--rule);font-size:15px}
+.spec div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px;padding:8px 0;border-bottom:1px solid var(--rule)}
+.spec .k{color:var(--mute)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.fb{padding:12px 14px;border-left:3px solid var(--mute);background:var(--panel);margin-bottom:12px;font-size:15px;white-space:pre-wrap}
+.fb.ok{border-color:var(--ok)}.fb.no{border-color:var(--red)}
+.fb strong{display:block}
+.hints{margin:0 0 12px;padding-left:1.2em;font-size:15px}.hints li{margin-bottom:6px}
+.sol{background:var(--code);border:1px solid var(--rule);padding:12px;font:13.5px/1.5 "JetBrains Mono",ui-monospace,monospace;margin:0 0 8px;white-space:pre}
+.take{font:600 17px/1.45 "Source Serif 4",Georgia,serif;border-top:2px solid var(--ok);padding-top:10px;margin-top:4px}
+</style>
+<main class="wrap">
+  <section id="left" aria-label="Exercise"></section>
+
+  <style>
+  .ed{border:1px solid var(--rule)}
+  .edbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px;border-bottom:1px solid var(--rule);background:var(--panel)}
+  .edbar .grow{flex:1;font-size:14px;color:var(--mute);padding-left:4px}
+  textarea{width:100%;display:block;border:0;resize:vertical;background:var(--code);color:var(--ink);padding:14px;font:15px/1.55 "JetBrains Mono",ui-monospace,monospace;tab-size:4;min-height:300px;white-space:pre;overflow-wrap:normal;overflow-x:auto}
+  .res{margin-top:16px;display:flex;flex-direction:column;gap:10px}
+  .meta{font-size:14px;color:var(--mute)}
+  .out{margin:0;background:var(--code);border:1px solid var(--rule);padding:12px 14px;font:13.5px/1.5 "JetBrains Mono",ui-monospace,monospace;white-space:pre;max-height:460px;overflow:auto}
+  .out.err{border-color:var(--red);color:var(--red);white-space:pre-wrap}
+  .out.warn{border-color:var(--warn);color:var(--warn);white-space:pre-wrap}
+  .lbl{font-size:13px;font-weight:600;color:var(--mute);margin-bottom:-4px}
+  .chart{display:block;max-width:100%;height:auto;background:#fff;border:1px solid var(--rule)}
+  .empty{color:var(--mute);font-size:15px;padding:18px;border:1px dashed var(--rule)}
+  .schema{margin-top:22px;border-top:1px solid var(--rule)}
+  .schema h3{font-size:20px;margin:14px 0 4px}
+  .schema > p{font-size:14px;color:var(--mute);margin:0 0 6px}
+  details{border-bottom:1px solid var(--rule)}
+  summary{cursor:pointer;padding:10px 0;font-weight:600;font-size:15px}
+  summary small{font-weight:400;color:var(--mute);margin-left:6px}
+  details p{margin:0 0 10px;font-size:14px;color:var(--mute)}
+  details code{font-size:13px;color:var(--ink)}
+  .note{font-size:13px;color:var(--mute);margin-top:14px}
+  </style>
+  <section aria-label="Code workspace">
+    <div class="ed">
+      <div class="edbar">
+        <span class="grow">Python · <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>Enter</kbd> runs</span>
+        <button id="reset">Reset code</button>
+        <button id="run" class="pri" disabled>Run</button>
+        <button id="chk" disabled>Check fix</button>
+      </div>
+      <label for="code" class="sr">Python code</label>
+      <textarea id="code" spellcheck="false" autocomplete="off" autocapitalize="off"></textarea>
+    </div>
+    <div class="res" id="res"><div class="empty">Run the notebook as it is first, and see what it claims.</div></div>
+    <div class="schema">
+      <h3>Data in every run</h3>
+      <p>These DataFrames are ready to use, along with <code>pd</code>, <code>np</code> and <code>proportions_ztest(count, nobs)</code>, a two-proportion z-test that returns <code>(z, p)</code> like the statsmodels one. Each run starts from a fresh copy.</p>
+      <div id="tables"></div>
+      <p class="note">Lion Coffee Co., its people and all data are fictional and generated for practice. Your work is saved in this browser only.</p>
+    </div>
+  </section>
+</main>
+
+<style>
+.credits{background:var(--panel);border-top:1px solid var(--rule)}
+.credits .wrap{padding-top:30px;padding-bottom:40px}.credits .wrap>*{max-width:860px}
+.credits h2{font-size:26px;margin-bottom:10px}
+.credits h3{font-size:19px;margin:26px 0 6px}
+.credits p{margin:0 0 10px;font-size:16px}
+.credits a{color:var(--slate);text-underline-offset:3px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 4px}
+.credits .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--ink);border-radius:6px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.credits .links a:hover{background:var(--ink);color:var(--bg)}
+.credits .links a:focus-visible{outline:3px solid var(--slate);outline-offset:2px}
+.faq{margin:14px 0 0;padding-left:1.2em}.faq li{margin-bottom:6px}
+html{scroll-padding-top:16px}
+</style>
+<footer class="credits" aria-label="About this casebook">
+  <div class="wrap">
+    <h2>About</h2>
+    <p>The Lion Coffee Python Casebook was made by <a href="https://www.linkedin.com/in/leoson-hoay/">Leoson Hoay</a>. I mentor people moving into data science and analytics. There are plenty of places to learn pandas syntax, but very few that teach you to doubt a result that looks fine. Every notebook here runs without an error and still gets the answer wrong. I hope fixing them builds the habit of checking.</p>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/leoson-hoay/">LinkedIn</a>
+      <a href="https://mentorcruise.com/mentor/leosonhoay/">MentorCruise</a>
+    </div>
+    <ul class="faq">
+      <li><a href="#security">You're running Python in my browser! Is that safe?</a></li>
+      <li><a href="#suggestions">I found a bug, or I have an idea for a new exercise.</a></li>
+      <li><a href="#tech">What technologies were used to build this?</a></li>
+      <li><a href="#data">Is any of this data real?</a></li>
+    </ul>
+
+    <h3 id="security">You're running Python in my browser! Is that safe?</h3>
+    <p>Yes. There is no server. Python runs inside your browser tab, in the same sandbox as any web page, and nothing you type is sent anywhere. Every run starts from a fresh copy of the data, and Reset code brings back the original notebook.</p>
+
+    <h3 id="suggestions">I found a bug, or I have an idea for a new exercise.</h3>
+    <p>Email me at <a href="mailto:leoson.public@gmail.com">leoson.public@gmail.com</a>, or send it my way on <a href="https://www.linkedin.com/in/leoson-hoay/">LinkedIn</a>. Fixes that the checker rejects but you think are right are especially useful, as are analysis mistakes you've seen at work.</p>
+
+    <h3 id="tech">What technologies were used to build this?</h3>
+    <p>Python runs on <a href="https://pyodide.org/">Pyodide</a>, which is CPython compiled to WebAssembly, with real pandas 2.3, NumPy and matplotlib. The first visit downloads about 35 MB from the jsDelivr CDN. The Lion Coffee data is the same dataset as the SQL Casebook, saved as CSV files. Your fix is checked by running a reference solution on a fresh copy of the data and comparing the two results row by row.</p>
+
+    <h3 id="data">Is any of this data real?</h3>
+    <p>No. Lion Coffee Co., its founders, staff and customers are all fictional, and every number was generated for practice. The mistakes in the notebooks were planted on purpose, and each one is a mistake that real analyses make.</p>
+  </div>
+</footer>
+
+<style>
+dialog{border:1px solid var(--rule);border-radius:8px;padding:0;width:min(720px,calc(100vw - 24px));background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+.dlg{padding:22px}
+.dlg h2{font-size:24px;margin-bottom:6px}
+.dlg p{margin:0 0 10px;font-size:15px;color:var(--mute)}
+.dlg textarea{min-height:360px;font-size:13px;border:1px solid var(--rule)}
+.dlg .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.dlg .msg{font-size:14px}.dlg .msg.ok{color:var(--ok)}
+.dlg .close{float:right}
+</style>
+<dialog id="xdlg" aria-labelledby="xtitle">
+  <div class="dlg">
+    <button class="close" id="xclose">Close</button>
+    <h2 id="xtitle">Export your progress</h2>
+    <p>Your code, what it returns, which notebooks you’ve fixed, as plain text. Copy it and send it to your mentor. Your progress itself stays saved in this browser.</p>
+    <label for="xout" class="sr">Exported progress</label>
+    <textarea id="xout" readonly></textarea>
+    <div class="row"><button id="xcopy" class="pri">Copy</button><span class="msg" id="xcmsg" role="status"></span></div>
+  </div>
+</dialog>
+
+<script src="https://cdn.jsdelivr.net/pyodide/v0.29.5/full/pyodide.js"></script>
+<script type="module">
+import { SECTIONS, TABLES } from './cases.js';
+import { HARNESS } from './harness.js';
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const KEY = 'lion-python-casebook-v1';
+let S = { solved: {}, drafts: {}, at: {} };
+try { S = Object.assign(S, JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+
+const all = SECTIONS.flatMap((s) => s.exercises);
+let sec = SECTIONS.find((s) => '#' + s.id === location.hash) || SECTIONS[0];
+let step = 0, py = null, mpl = null, ui = { hints: 0, sol: false, fb: null };
+const ex = () => sec.exercises[step];
+
+/* ---------- Python ---------- */
+async function boot() {
+  const st = $('py');
+  try {
+    if (typeof loadPyodide !== 'function') throw new Error('the Python runtime could not be downloaded');
+    st.textContent = 'Downloading Python (first visit only, about 25 MB)…';
+    py = await loadPyodide();
+    st.textContent = 'Loading pandas…';
+    await py.loadPackage(['pandas'], { messageCallback: () => {} });
+    mpl = py.loadPackage(['matplotlib'], { messageCallback: () => {} }).then(() => { py.globals.get('mpl_setup')(); return true; });
+    mpl.catch(() => {});
+    st.textContent = 'Loading the Lion Coffee data…';
+    py.FS.mkdirTree('/data');
+    await Promise.all(Object.keys(TABLES).map(async (t) => {
+      const r = await fetch(`./data/${t}.csv`);
+      if (!r.ok) throw new Error(`${t}.csv ${r.status}`);
+      py.FS.writeFile(`/data/${t}.csv`, await r.text());
+    }));
+    py.runPython(HARNESS);
+    py.globals.get('load')('/data');
+    const v = py.runPython('import sys, pandas; f"Python {sys.version.split()[0]} · pandas {pandas.__version__}"');
+    st.className = 'ready';
+    st.textContent = `${v} is running in this tab.`;
+    $('run').disabled = $('chk').disabled = false;
+    drawLeft();
+  } catch (e) {
+    st.className = 'bad';
+    st.textContent = `Python couldn’t start here (${e.message}). Check your connection and reload the page.`;
+  }
+}
+const tick = () => new Promise((r) => setTimeout(r, 30));
+function pyRun(code) { return JSON.parse(py.globals.get('run')(code)); }
+function pyCheck(code, t) { return JSON.parse(py.globals.get('check')(code, t.solution, t.code, JSON.stringify(t.check || {}))); }
+const needsMpl = (code) => /matplotlib|\bplt\./.test(code);
+async function ensureMpl(code) {
+  if (!needsMpl(code) || !mpl) return true;
+  $('res').innerHTML = '<div class="meta">Loading matplotlib (first chart only)…</div>';
+  try { await mpl; return true; } catch (e) { $('res').innerHTML = '<pre class="out err">matplotlib could not be loaded. Check your connection and reload the page.</pre>'; return false; }
+}
+
+async function run() {
+  if (!py) return null;
+  const code = $('code').value;
+  if (!(await ensureMpl(code))) return null;
+  $('res').innerHTML = '<div class="meta">Running…</div>';
+  await tick();
+  const t0 = performance.now();
+  const r = pyRun(code);
+  drawOut(r, performance.now() - t0);
+  return r;
+}
+function drawOut(r, ms) {
+  const parts = [`<div class="meta">Ran in ${ms < 1000 ? ms.toFixed(0) + ' ms' : (ms / 1000).toFixed(2) + ' s'}</div>`];
+  if (r.warnings.length) parts.push(`<div class="lbl">Warning</div><pre class="out warn">${esc(r.warnings.join('\n'))}</pre>`);
+  if (r.stdout) parts.push(`<div class="lbl">Printed</div><pre class="out">${esc(r.stdout)}</pre>`);
+  if (r.error) parts.push(`<div class="lbl">Error</div><pre class="out err">${esc(r.error)}</pre>`);
+  if (r.shown != null) parts.push(`<div class="lbl">Output</div><pre class="out">${esc(r.shown)}</pre>`);
+  for (const img of r.images || []) parts.push(`<div class="lbl">Chart</div><img class="chart" alt="The chart your code drew" src="data:image/png;base64,${esc(img)}">`);
+  if (r.result != null) parts.push(`<div class="lbl">result</div><pre class="out">${esc(r.result)}</pre>`);
+  if (parts.length === 1) parts.push('<div class="empty">No output. End your code with <code>result</code> to see it.</div>');
+  $('res').innerHTML = parts.join('');
+}
+async function check() {
+  if (!py) return;
+  const t = ex();
+  if (!(await run())) return;
+  ui.fb = { ok: false, msg: 'Checking…' }; drawLeft(); await tick();
+  try { ui.fb = pyCheck($('code').value, t); } catch (e) { ui.fb = { ok: false, msg: e.message }; }
+  if (ui.fb.ok && !S.solved[t.id]) { S.solved[t.id] = true; save(); drawNav(); }
+  drawLeft();
+}
+
+/* ---------- drawing ---------- */
+const doneIn = (s) => s.exercises.filter((t) => S.solved[t.id]).length;
+function drawNav() {
+  $('nav').innerHTML = SECTIONS.map((s) => `<a href="#${s.id}" ${s === sec ? 'aria-current="page"' : ''}><small>${esc(s.level)} · ${doneIn(s)}/${s.exercises.length} fixed</small><span>${esc(s.title)}</span></a>`).join('');
+  const n = all.filter((t) => S.solved[t.id]).length;
+  $('pdone').textContent = `${n} / ${all.length}`;
+  $('pbar').style.width = (100 * n / all.length) + '%';
+}
+function drawLeft() {
+  const t = ex();
+  const steps = sec.exercises.map((x, i) => `<button data-step="${i}" ${i === step ? 'aria-current="step"' : ''} class="${S.solved[x.id] ? 'done' : ''}" aria-label="Notebook ${i + 1}${S.solved[x.id] ? ', fixed' : ''}">${S.solved[x.id] ? '✓ ' : ''}${i + 1}</button>`).join('');
+  const fb = ui.fb ? `<div class="fb ${ui.fb.ok ? 'ok' : 'no'}" role="status"><strong>${ui.fb.ok ? 'Fixed.' : ui.fb.msg === 'Checking…' ? '' : 'Not yet.'}</strong>${esc(ui.fb.msg)}</div>` : '';
+  $('left').innerHTML = `<div class="from">From ${esc(sec.from)}</div>
+    <p class="brief">${esc(sec.brief)}</p>
+    <div class="steps" role="group" aria-label="Notebooks">${steps}</div>
+    <div class="task">
+      <h2>${step + 1}. ${esc(t.title)}</h2>
+      <div class="claim"><b>What the notebook claims</b>${esc(t.claim)}</div>
+      <p>${esc(t.task)}</p>
+      <div class="spec">
+        <div><span class="k">result</span><span>${esc(t.expect)}</span></div>
+      </div>
+      <div class="acts">
+        <button id="chk2" class="pri" ${py ? '' : 'disabled'}>Check fix</button>
+        <button id="hint" ${ui.hints >= t.hints.length ? 'disabled' : ''}>${ui.hints ? 'Another hint' : 'Hint'} (${ui.hints}/${t.hints.length})</button>
+        <button id="showsol">${ui.sol ? 'Hide solution' : 'Show solution'}</button>
+      </div>
+      ${fb}
+      ${ui.hints ? `<ol class="hints">${t.hints.slice(0, ui.hints).map((h) => `<li>${esc(h)}</li>`).join('')}</ol>` : ''}
+      ${ui.sol ? `<pre class="sol">${esc(t.solution)}</pre><div class="acts" style="margin-top:0"><button id="usesol">Copy into editor</button></div>` : ''}
+      ${S.solved[t.id] ? `<p class="take">${esc(t.takeaway)}</p>` : ''}
+    </div>`;
+}
+function drawTables() {
+  $('tables').innerHTML = Object.entries(TABLES).map(([n, t]) => `<details><summary>${esc(n)}</summary><p><code>${esc(t.cols)}</code></p><p>${esc(t.note)}</p></details>`).join('');
+}
+function go(s, st) {
+  if (s) sec = s;
+  step = Math.min(sec.exercises.length - 1, Math.max(0, Math.round(+(st ?? S.at[sec.id] ?? 0)) || 0));
+  S.at[sec.id] = step; save();
+  ui = { hints: 0, sol: false, fb: null };
+  $('code').value = S.drafts[ex().id] ?? ex().code;
+  $('res').innerHTML = '<div class="empty">Run the notebook as it is first, and see what it claims.</div>';
+  drawNav(); drawLeft();
+}
+
+/* ---------- export ---------- */
+async function exportText() {
+  const n = all.filter((t) => S.solved[t.id]).length;
+  const rule = '='.repeat(64), thin = '-'.repeat(64);
+  const L = ['LION COFFEE PYTHON CASEBOOK: PROGRESS EXPORT',
+    `Exported ${new Date().toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'short' })}`,
+    `Fixed ${n} of ${all.length} notebooks`];
+  if (!py) L.push('(Python was still loading, so outputs are not included.)');
+  for (const [i, s] of SECTIONS.entries()) {
+    L.push('', rule, `SECTION ${i + 1}: ${s.title.toUpperCase()}  (${doneIn(s)}/${s.exercises.length} fixed)`, rule);
+    for (const [j, t] of s.exercises.entries()) {
+      const code = S.drafts[t.id];
+      const status = S.solved[t.id] ? 'FIXED' : code && code.trim() !== t.code.trim() ? 'NOT FIXED YET' : 'NOT STARTED';
+      L.push('', `Notebook ${j + 1}. ${t.title}  [${status}]`, thin);
+      if (status === 'NOT STARTED') { L.push('(code not changed)'); continue; }
+      L.push('Code:', code.trim(), '');
+      if (!py) { L.push('Output: (not run)'); continue; }
+      if (needsMpl(code) && mpl) { try { await mpl; } catch (e) {} }
+      const r = pyRun(code);
+      const show = (x) => x.split('\n').slice(0, 15).join('\n') + (x.split('\n').length > 15 ? '\n…' : '');
+      L.push('Output:');
+      if (r.error) L.push('Error: ' + r.error);
+      if (r.warnings.length) L.push(...r.warnings.map((w) => 'Warning: ' + w));
+      if (r.shown != null) L.push(show(r.shown));
+      else if (r.result != null) L.push(show(r.result));
+      else if (!r.error) L.push('(nothing shown)');
+    }
+  }
+  return L.join('\n');
+}
+$('xbtn').onclick = async () => {
+  $('xcmsg').textContent = ''; $('xout').value = 'Preparing your export…';
+  $('xdlg').showModal(); await tick();
+  $('xout').value = await exportText();
+};
+$('xclose').onclick = () => $('xdlg').close();
+$('xcopy').onclick = async () => {
+  const m = $('xcmsg');
+  try { await navigator.clipboard.writeText($('xout').value); m.className = 'msg ok'; m.textContent = 'Copied.'; }
+  catch (e) { $('xout').select(); m.className = 'msg'; m.textContent = 'Copy was blocked here. The text is selected, so press Ctrl+C (⌘+C on a Mac).'; }
+};
+
+/* ---------- events ---------- */
+$('left').addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.step) return go(null, +b.dataset.step);
+  const t = ex();
+  if (b.id === 'hint') { ui.hints = Math.min(t.hints.length, ui.hints + 1); drawLeft(); }
+  if (b.id === 'showsol') { ui.sol = !ui.sol; drawLeft(); }
+  if (b.id === 'usesol') { $('code').value = t.solution; S.drafts[t.id] = t.solution; save(); $('code').focus(); }
+  if (b.id === 'chk2') check();
+});
+$('run').onclick = run;
+$('chk').onclick = check;
+$('reset').onclick = () => { $('code').value = ex().code; delete S.drafts[ex().id]; save(); };
+$('code').addEventListener('keydown', (e) => {
+  if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') { e.preventDefault(); run(); }
+  if (e.key === 'Tab' && !e.shiftKey) { e.preventDefault(); const el = e.target, a = el.selectionStart; el.setRangeText('    ', a, el.selectionEnd, 'end'); }
+});
+$('code').addEventListener('input', () => { S.drafts[ex().id] = $('code').value; save(); });
+addEventListener('hashchange', () => { const s = SECTIONS.find((x) => '#' + x.id === location.hash); if (s && s !== sec) go(s); });
+
+drawTables();
+go(sec, S.at[sec.id]);
+boot();
+</script>
+</body>
+</html>

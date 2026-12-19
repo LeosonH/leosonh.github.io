@@ -1,0 +1,23 @@
+product_id,product_name,category,unit_price,unit_cost
+1,Pride House Blend 12oz,beans,15.00,5.10
+2,Roar Dark Roast 12oz,beans,15.00,5.20
+3,Decaf Swiss Water 12oz,beans,17.00,6.30
+4,Ethiopia Guji 12oz,beans,21.00,8.40
+5,Colombia Huila 12oz,beans,19.00,7.10
+6,Guatemala Antigua 12oz,beans,19.00,7.00
+7,Kenya AA 12oz,beans,23.00,9.60
+8,Mane Espresso 12oz,beans,16.00,5.50
+9,Savanna Cold Brew Blend 2lb,beans,34.00,12.80
+10,Pride House Blend 5lb,beans,62.00,24.00
+11,Mane Espresso 5lb,beans,66.00,25.50
+12,Seasonal Single Origin 12oz,beans,22.00,8.90
+13,Pour-over Dripper,equipment,32.00,11.00
+14,Burr Grinder,equipment,149.00,82.00
+15,Gooseneck Kettle,equipment,68.00,31.00
+16,French Press 34oz,equipment,39.00,14.50
+17,Paper Filters (100),equipment,8.00,2.10
+18,Digital Scale,equipment,29.00,12.40
+19,Lion Den Mug,merch,18.00,5.80
+20,Travel Tumbler,merch,28.00,9.90
+21,Canvas Tote,merch,16.00,4.60
+22,Gift Card $25,merch,25.00,25.00

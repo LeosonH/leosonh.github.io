@@ -1,0 +1,1653 @@
+subscription_id,customer_id,plan,promo_code,started_at,cancelled_at,cancel_reason
+1,380,biweekly,,2024-01-22,2026-03-19,moving
+2,3186,monthly,,2024-01-24,2024-08-18,quality
+3,2022,monthly,,2024-01-25,,
+4,6407,monthly,,2024-01-30,,
+5,5629,monthly,,2024-02-01,2024-05-30,moving
+6,5214,monthly,,2024-02-03,2024-04-25,switched brands
+7,1924,biweekly,,2024-02-06,2025-08-05,too much coffee
+8,1690,monthly,,2024-02-16,2024-06-15,too much coffee
+9,4548,monthly,,2024-02-16,2025-08-07,other
+10,2983,monthly,,2024-02-17,2024-07-10,switched brands
+11,5560,biweekly,,2024-02-20,2024-12-18,moving
+12,2631,monthly,,2024-02-21,2024-04-14,switched brands
+13,6458,biweekly,,2024-02-21,2024-03-12,other
+14,2818,monthly,,2024-02-22,2026-04-16,quality
+15,465,monthly,,2024-02-23,2024-10-18,quality
+16,2488,monthly,,2024-02-23,2026-03-14,other
+17,818,monthly,,2024-02-24,2025-04-23,moving
+18,2380,biweekly,,2024-02-24,2025-03-22,moving
+19,6047,monthly,,2024-02-25,2024-06-18,switched brands
+20,233,monthly,,2024-02-26,2025-06-17,other
+21,4399,monthly,,2024-02-26,2024-05-23,too expensive
+22,4517,monthly,,2024-02-26,2025-05-22,too expensive
+23,5597,monthly,,2024-02-29,,
+24,2284,monthly,,2024-03-05,2025-06-02,too expensive
+25,2140,monthly,,2024-03-06,2024-04-30,quality
+26,4420,monthly,,2024-03-08,2025-04-02,switched brands
+27,6449,biweekly,,2024-03-10,2025-05-02,switched brands
+28,5163,monthly,,2024-03-11,,
+29,4026,monthly,,2024-03-12,2025-03-11,too much coffee
+30,5587,monthly,,2024-03-12,,
+31,5996,biweekly,,2024-03-12,2025-04-06,quality
+32,3579,monthly,,2024-03-14,2024-10-05,other
+33,5092,monthly,,2024-03-14,2024-07-08,quality
+34,5185,monthly,,2024-03-15,2025-12-14,too much coffee
+35,6957,monthly,,2024-03-15,2024-06-08,switched brands
+36,161,monthly,,2024-03-16,2024-08-10,quality
+37,2145,monthly,,2024-03-20,2024-07-11,other
+38,6855,monthly,,2024-03-22,2025-08-22,too much coffee
+39,1789,monthly,,2024-03-24,2024-11-20,too expensive
+40,270,monthly,,2024-03-25,2025-05-20,quality
+41,867,monthly,,2024-03-25,2025-11-18,switched brands
+42,3924,monthly,,2024-03-25,2024-08-21,too expensive
+43,1125,biweekly,,2024-03-26,,
+44,3882,monthly,,2024-03-27,2025-11-19,other
+45,1040,monthly,,2024-03-28,2024-05-24,too expensive
+46,2857,monthly,,2024-03-28,2024-05-23,quality
+47,6347,monthly,,2024-03-28,2024-11-21,switched brands
+48,2757,monthly,,2024-03-29,,
+49,4945,biweekly,,2024-03-29,2026-06-23,switched brands
+50,1081,monthly,,2024-03-30,,
+51,4395,monthly,,2024-03-30,,
+52,3580,biweekly,,2024-03-31,2024-06-25,quality
+53,3530,biweekly,,2024-04-02,2024-07-26,switched brands
+54,6348,monthly,,2024-04-04,,
+55,981,monthly,,2024-04-05,2024-06-28,switched brands
+56,3242,biweekly,,2024-04-05,2025-09-30,quality
+57,4058,monthly,,2024-04-05,2024-08-05,too much coffee
+58,4540,monthly,,2024-04-05,2024-10-05,too much coffee
+59,1249,monthly,,2024-04-06,2024-07-05,too much coffee
+60,6729,monthly,,2024-04-06,2024-10-30,switched brands
+61,1394,monthly,,2024-04-07,2025-04-06,too much coffee
+62,2872,monthly,,2024-04-07,2025-02-02,quality
+63,2130,biweekly,,2024-04-08,2025-11-03,quality
+64,4193,monthly,,2024-04-08,2024-12-31,other
+65,4554,monthly,,2024-04-08,,
+66,3873,monthly,,2024-04-09,2024-11-02,switched brands
+67,2123,monthly,,2024-04-10,2025-04-04,quality
+68,5635,monthly,,2024-04-10,,
+69,1485,monthly,,2024-04-11,2025-06-03,other
+70,1785,monthly,,2024-04-16,2025-03-11,quality
+71,3912,monthly,,2024-04-16,2025-01-14,moving
+72,1430,monthly,,2024-04-17,,
+73,2679,monthly,,2024-04-18,2024-11-10,switched brands
+74,4791,monthly,,2024-04-19,,
+75,5812,monthly,,2024-04-19,2024-07-18,moving
+76,1297,monthly,,2024-04-21,2024-05-14,switched brands
+77,1108,monthly,,2024-04-22,2025-09-22,too much coffee
+78,2661,monthly,,2024-04-22,,
+79,4167,monthly,,2024-04-22,2025-10-20,moving
+80,5856,monthly,,2024-04-22,,
+81,6087,monthly,,2024-04-23,2024-10-14,other
+82,134,monthly,,2024-04-25,2024-06-21,too expensive
+83,1448,biweekly,,2024-04-25,2024-09-16,other
+84,1996,monthly,,2024-04-25,2024-09-19,switched brands
+85,2540,monthly,,2024-04-25,,
+86,6779,monthly,,2024-04-25,2025-03-23,moving
+87,2908,monthly,,2024-04-30,2025-03-24,quality
+88,3848,monthly,,2024-05-02,2024-12-01,too much coffee
+89,54,monthly,,2024-05-04,2025-01-02,moving
+90,1101,monthly,,2024-05-04,2024-11-04,too much coffee
+91,2014,monthly,,2024-05-04,2024-12-31,too expensive
+92,4449,monthly,,2024-05-04,2024-12-31,too expensive
+93,2177,monthly,,2024-05-05,2024-05-30,switched brands
+94,5049,monthly,,2024-05-05,2024-09-26,other
+95,5513,monthly,,2024-05-07,2024-08-02,quality
+96,3593,monthly,,2024-05-08,2024-06-07,moving
+97,1449,biweekly,,2024-05-09,2025-12-05,too expensive
+98,1697,monthly,,2024-05-09,2025-07-04,quality
+99,3753,monthly,,2024-05-09,2025-07-01,other
+100,1596,monthly,,2024-05-10,2026-04-05,quality
+101,5068,monthly,,2024-05-11,2026-01-05,quality
+102,2753,biweekly,,2024-05-12,2025-05-10,moving
+103,3715,monthly,,2024-05-13,,
+104,4213,monthly,,2024-05-13,2024-10-12,too much coffee
+105,6476,monthly,,2024-05-13,2024-11-04,other
+106,6920,monthly,,2024-05-14,2024-08-13,too much coffee
+107,1163,monthly,,2024-05-15,2025-07-06,other
+108,3160,monthly,,2024-05-15,2025-05-12,too expensive
+109,961,monthly,,2024-05-16,2024-09-12,too expensive
+110,1951,monthly,,2024-05-16,2024-07-08,switched brands
+111,3888,monthly,,2024-05-17,,
+112,6265,monthly,,2024-05-17,2024-11-08,other
+113,2084,monthly,,2024-05-19,2025-09-10,other
+114,4357,monthly,,2024-05-19,2024-11-19,too much coffee
+115,4793,monthly,,2024-05-20,2024-12-13,switched brands
+116,1261,monthly,,2024-05-24,2025-01-17,switched brands
+117,1961,biweekly,,2024-05-24,2025-11-16,other
+118,5237,monthly,,2024-05-24,2026-02-16,other
+119,3376,biweekly,,2024-05-26,2025-10-23,too expensive
+120,3479,monthly,,2024-05-26,2024-06-21,quality
+121,2837,monthly,,2024-05-27,2024-09-21,switched brands
+122,2427,biweekly,,2024-05-28,,
+123,3090,biweekly,,2024-05-28,2025-05-21,switched brands
+124,3493,monthly,,2024-05-28,2026-01-28,too much coffee
+125,3181,monthly,,2024-05-29,2025-02-23,quality
+126,6961,monthly,,2024-05-29,2025-05-22,switched brands
+127,104,monthly,,2024-05-30,,
+128,633,biweekly,,2024-05-30,,
+129,3371,monthly,,2024-05-30,2024-06-26,too expensive
+130,4472,monthly,,2024-05-30,,
+131,3739,monthly,,2024-06-01,,
+132,5617,monthly,,2024-06-01,,
+133,4924,monthly,,2024-06-02,,
+134,1858,monthly,,2024-06-03,2024-07-27,switched brands
+135,5980,monthly,,2024-06-05,2025-07-04,too much coffee
+136,6242,monthly,,2024-06-05,2024-12-03,moving
+137,2680,monthly,,2024-06-09,2024-07-07,moving
+138,3065,biweekly,,2024-06-09,2025-03-03,quality
+139,5124,biweekly,,2024-06-10,2025-01-03,switched brands
+140,1991,monthly,,2024-06-12,,
+141,5026,monthly,,2024-06-12,,
+142,1804,monthly,,2024-06-13,2024-11-04,other
+143,3643,monthly,,2024-06-13,2024-11-13,too much coffee
+144,3533,biweekly,,2024-06-14,,
+145,5338,biweekly,,2024-06-14,,
+146,3601,monthly,,2024-06-15,2025-09-11,too expensive
+147,5312,monthly,,2024-06-15,,
+148,919,monthly,,2024-06-17,2025-05-17,too much coffee
+149,32,monthly,,2024-06-18,2025-04-12,quality
+150,1640,monthly,,2024-06-18,,
+151,344,monthly,,2024-06-20,,
+152,4567,monthly,,2024-06-20,2024-09-16,too expensive
+153,1499,monthly,,2024-06-21,2025-01-17,too expensive
+154,2581,monthly,,2024-06-21,2025-04-14,switched brands
+155,1372,monthly,,2024-06-22,,
+156,2629,monthly,,2024-06-22,2025-03-17,quality
+157,4099,monthly,,2024-06-22,,
+158,4269,monthly,,2024-06-22,2025-01-17,quality
+159,3262,monthly,,2024-06-24,2025-02-22,moving
+160,4288,monthly,,2024-06-25,,
+161,1908,monthly,,2024-06-26,2024-09-23,too expensive
+162,3594,biweekly,,2024-06-27,2025-11-27,too much coffee
+163,1123,monthly,,2024-06-29,2025-02-27,moving
+164,3682,monthly,,2024-06-29,2025-07-26,moving
+165,6948,biweekly,,2024-07-02,,
+166,4454,biweekly,,2024-07-04,2025-01-29,quality
+167,1135,monthly,,2024-07-05,2024-09-01,too expensive
+168,6773,monthly,,2024-07-05,2025-01-03,moving
+169,6782,monthly,,2024-07-05,2025-12-02,moving
+170,4460,monthly,,2024-07-06,2024-08-28,other
+171,5899,monthly,,2024-07-06,2026-06-28,other
+172,5394,monthly,,2024-07-07,2025-08-06,too much coffee
+173,5940,monthly,,2024-07-08,2024-12-30,other
+174,1589,monthly,,2024-07-10,,
+175,3221,monthly,,2024-07-10,2026-06-02,switched brands
+176,4873,monthly,,2024-07-10,2025-11-02,switched brands
+177,4125,monthly,,2024-07-11,2025-01-04,switched brands
+178,2884,monthly,,2024-07-12,2024-09-03,other
+179,4687,monthly,,2024-07-12,2024-11-03,other
+180,5143,monthly,,2024-07-13,2025-04-05,other
+181,2909,monthly,,2024-07-14,2025-08-06,other
+182,5194,monthly,,2024-07-15,,
+183,553,monthly,,2024-07-16,,
+184,6572,monthly,,2024-07-16,,
+185,3417,monthly,,2024-07-18,,
+186,3796,biweekly,,2024-07-18,2024-09-09,other
+187,747,monthly,,2024-07-19,2024-10-16,too expensive
+188,2705,biweekly,,2024-07-19,2025-11-15,too expensive
+189,707,monthly,,2024-07-20,2024-11-17,too expensive
+190,2557,monthly,,2024-07-20,,
+191,5844,biweekly,,2024-07-21,,
+192,550,monthly,,2024-07-22,2025-03-22,too much coffee
+193,3852,biweekly,,2024-07-22,2025-06-16,quality
+194,1191,monthly,,2024-07-24,2025-06-19,quality
+195,2521,monthly,,2024-07-24,,
+196,764,monthly,,2024-07-25,,
+197,4959,monthly,,2024-07-27,2025-05-23,too expensive
+198,2334,biweekly,,2024-07-28,,
+199,6092,monthly,,2024-07-28,2025-12-28,too much coffee
+200,3855,monthly,,2024-07-29,2024-11-20,other
+201,5772,monthly,,2024-07-31,2025-07-30,too much coffee
+202,2633,monthly,,2024-08-01,2025-02-20,other
+203,2442,monthly,,2024-08-04,,
+204,4137,monthly,,2024-08-04,2025-06-01,moving
+205,1941,monthly,,2024-08-05,2024-08-31,quality
+206,4927,monthly,,2024-08-05,2024-10-01,too expensive
+207,3587,monthly,,2024-08-06,2026-04-05,too much coffee
+208,212,biweekly,,2024-08-09,2026-06-05,too expensive
+209,2935,monthly,,2024-08-09,,
+210,6302,monthly,,2024-08-09,2025-05-08,moving
+211,75,monthly,,2024-08-10,2024-11-10,too much coffee
+212,402,monthly,,2024-08-10,2026-05-04,switched brands
+213,3850,monthly,,2024-08-10,,
+214,4197,monthly,,2024-08-12,2026-02-07,quality
+215,3444,monthly,,2024-08-13,2025-04-12,too much coffee
+216,6545,biweekly,,2024-08-13,2025-02-12,too much coffee
+217,1442,monthly,,2024-08-14,2025-09-10,too expensive
+218,3694,monthly,,2024-08-14,2025-06-09,quality
+219,1578,monthly,,2024-08-15,2024-12-12,moving
+220,5292,monthly,,2024-08-16,2025-08-09,switched brands
+221,5927,monthly,,2024-08-16,2025-10-13,moving
+222,3053,biweekly,,2024-08-17,2024-09-11,switched brands
+223,5866,monthly,,2024-08-17,,
+224,877,monthly,,2024-08-18,,
+225,1481,monthly,,2024-08-19,,
+226,251,monthly,,2024-08-20,2025-01-16,too expensive
+227,4665,monthly,,2024-08-21,2025-11-20,too much coffee
+228,4107,monthly,,2024-08-22,2025-04-14,other
+229,4609,biweekly,,2024-08-22,2025-09-13,other
+230,5851,monthly,,2024-08-22,2025-10-15,switched brands
+231,1197,monthly,,2024-08-23,,
+232,6089,monthly,,2024-08-23,2024-10-20,too expensive
+233,1273,monthly,,2024-08-25,2024-11-16,other
+234,3863,monthly,,2024-08-25,,
+235,1677,monthly,,2024-08-26,2026-02-20,quality
+236,3700,monthly,,2024-08-26,2025-08-23,too expensive
+237,5073,monthly,,2024-08-27,2026-06-23,too expensive
+238,3072,monthly,,2024-08-29,,
+239,3,monthly,,2024-08-30,2025-03-30,too much coffee
+240,2386,monthly,,2024-08-30,2025-10-29,too much coffee
+241,2623,monthly,,2024-08-30,2026-02-23,quality
+242,5109,biweekly,,2024-08-30,2024-10-24,quality
+243,5336,biweekly,,2024-08-30,2024-09-30,too much coffee
+244,5455,monthly,,2024-08-30,2025-06-27,too expensive
+245,1548,monthly,,2024-08-31,2025-08-27,too expensive
+246,6598,monthly,,2024-09-01,,
+247,6103,monthly,,2024-09-02,2026-01-01,too much coffee
+248,6860,monthly,,2024-09-04,2024-11-03,too much coffee
+249,2949,monthly,,2024-09-08,,
+250,5002,monthly,,2024-09-08,2025-12-07,too much coffee
+251,4561,monthly,,2024-09-11,2024-12-02,other
+252,1534,monthly,,2024-09-12,,
+253,4795,monthly,,2024-09-12,2025-03-03,other
+254,910,biweekly,,2024-09-13,2025-05-10,too expensive
+255,6842,monthly,,2024-09-14,,
+256,3554,biweekly,,2024-09-15,,
+257,5694,monthly,,2024-09-15,2025-06-09,quality
+258,6330,monthly,,2024-09-15,2025-04-15,too much coffee
+259,1227,monthly,,2024-09-16,,
+260,2887,monthly,,2024-09-16,2025-02-09,switched brands
+261,4165,biweekly,,2024-09-16,2025-03-11,quality
+262,4282,monthly,,2024-09-17,2024-12-12,quality
+263,1847,biweekly,,2024-09-19,2025-05-18,too much coffee
+264,2833,monthly,,2024-09-19,2024-12-12,switched brands
+265,1104,monthly,,2024-09-20,2024-12-20,too much coffee
+266,2681,monthly,,2024-09-21,2025-05-19,moving
+267,6436,monthly,,2024-09-21,2025-05-16,quality
+268,2079,monthly,,2024-09-22,2026-05-13,other
+269,2974,biweekly,,2024-09-23,2025-10-21,moving
+270,4146,biweekly,,2024-09-23,,
+271,4874,biweekly,,2024-09-23,,
+272,4885,monthly,,2024-09-24,2025-04-18,quality
+273,6229,monthly,,2024-09-25,2025-06-20,quality
+274,292,monthly,,2024-09-26,2026-02-17,other
+275,822,monthly,,2024-09-26,2025-05-17,other
+276,1561,monthly,,2024-09-26,2026-03-22,too expensive
+277,4950,monthly,,2024-09-26,2025-03-23,too expensive
+278,6167,monthly,,2024-09-26,,
+279,2389,monthly,,2024-09-27,2024-11-19,other
+280,2933,monthly,,2024-09-27,2025-04-27,too much coffee
+281,4599,monthly,,2024-09-27,,
+282,5440,monthly,,2024-09-27,2024-11-22,quality
+283,2936,monthly,,2024-09-28,2024-10-21,switched brands
+284,3585,monthly,,2024-09-28,,
+285,4549,monthly,,2024-09-28,2025-02-24,too expensive
+286,1086,biweekly,,2024-09-29,,
+287,1420,monthly,,2024-09-29,2025-05-22,switched brands
+288,2238,monthly,,2024-09-30,2025-03-27,too expensive
+289,2861,monthly,,2024-10-01,,
+290,4389,biweekly,,2024-10-01,2026-02-27,moving
+291,4485,monthly,,2024-10-01,2025-03-24,other
+292,5738,monthly,,2024-10-01,2024-12-01,too much coffee
+293,6393,biweekly,,2024-10-01,,
+294,178,monthly,,2024-10-02,,
+295,450,monthly,,2024-10-03,,
+296,3189,monthly,,2024-10-03,,
+297,3922,monthly,,2024-10-03,2024-12-27,switched brands
+298,6465,monthly,,2024-10-03,2025-08-27,switched brands
+299,1606,monthly,,2024-10-04,2025-03-04,too much coffee
+300,6906,monthly,,2024-10-04,2025-02-03,moving
+301,667,monthly,,2024-10-05,2025-06-29,quality
+302,1937,monthly,,2024-10-06,,
+303,5135,monthly,,2024-10-06,2025-03-29,other
+304,6471,monthly,,2024-10-06,2025-10-31,switched brands
+305,1323,monthly,,2024-10-07,2024-12-07,too much coffee
+306,585,monthly,,2024-10-09,,
+307,3079,monthly,,2024-10-09,,
+308,5253,monthly,,2024-10-10,2024-11-05,quality
+309,3900,monthly,,2024-10-11,,
+310,2899,monthly,,2024-10-12,,
+311,2113,monthly,,2024-10-13,2026-02-12,too much coffee
+312,2142,biweekly,,2024-10-13,,
+313,3214,monthly,,2024-10-13,2025-06-13,too much coffee
+314,3286,monthly,,2024-10-13,2025-10-12,too much coffee
+315,4973,monthly,,2024-10-13,,
+316,1477,monthly,,2024-10-14,,
+317,3602,monthly,,2024-10-18,,
+318,1059,monthly,,2024-10-19,,
+319,3507,monthly,,2024-10-19,2025-11-11,switched brands
+320,3886,biweekly,,2024-10-19,2025-11-11,other
+321,4397,monthly,,2024-10-19,2025-11-13,switched brands
+322,6881,biweekly,,2024-10-19,2026-01-12,switched brands
+323,2104,monthly,,2024-10-20,2025-04-20,too much coffee
+324,2013,monthly,,2024-10-21,2025-06-19,moving
+325,2029,monthly,,2024-10-21,2025-06-12,other
+326,4722,monthly,,2024-10-22,2025-10-19,too expensive
+327,362,monthly,,2024-10-23,2024-11-21,moving
+328,3269,monthly,,2024-10-23,2025-03-14,other
+329,6970,monthly,,2024-10-23,,
+330,1225,monthly,,2024-10-24,2025-03-22,moving
+331,5423,biweekly,,2024-10-25,,
+332,445,monthly,,2024-10-26,2025-10-21,quality
+333,3790,monthly,,2024-10-26,,
+334,5016,monthly,,2024-10-26,2025-08-22,too expensive
+335,322,monthly,,2024-10-27,2025-05-19,other
+336,1641,monthly,,2024-10-27,2025-03-20,switched brands
+337,3294,biweekly,,2024-10-28,2025-11-21,switched brands
+338,4661,monthly,,2024-10-29,2026-03-22,switched brands
+339,999,monthly,,2024-10-30,2024-11-24,quality
+340,1763,monthly,,2024-10-31,2025-09-29,moving
+341,2166,biweekly,,2024-10-31,2025-08-31,too much coffee
+342,2254,monthly,,2024-10-31,,
+343,5243,monthly,,2024-10-31,2025-05-30,moving
+344,6867,monthly,,2024-10-31,2026-01-28,too expensive
+345,206,monthly,,2024-11-01,2024-11-25,quality
+346,1566,biweekly,,2024-11-01,,
+347,2067,biweekly,,2024-11-03,2026-05-03,too much coffee
+348,6534,biweekly,,2024-11-03,,
+349,574,monthly,,2024-11-05,2025-06-04,moving
+350,2000,monthly,,2024-11-06,,
+351,688,monthly,,2024-11-07,,
+352,2702,monthly,,2024-11-07,2025-09-03,too expensive
+353,6277,monthly,,2024-11-07,2026-01-05,moving
+354,859,monthly,,2024-11-08,,
+355,4439,monthly,,2024-11-09,,
+356,1315,monthly,,2024-11-10,2026-01-09,too much coffee
+357,4114,monthly,,2024-11-11,2025-04-06,quality
+358,3671,monthly,,2024-11-13,2025-01-13,too much coffee
+359,6526,biweekly,,2024-11-13,,
+360,2402,biweekly,,2024-11-14,2025-04-05,other
+361,3564,monthly,,2024-11-15,,
+362,4596,monthly,,2024-11-15,,
+363,5203,monthly,,2024-11-15,,
+364,763,monthly,,2024-11-16,2025-05-14,moving
+365,5037,biweekly,,2024-11-16,,
+366,249,monthly,,2024-11-17,2025-07-14,too expensive
+367,1822,monthly,,2024-11-18,,
+368,4019,biweekly,,2024-11-19,2025-04-17,moving
+369,4995,monthly,,2024-11-19,,
+370,6024,monthly,,2024-11-19,2024-12-18,too much coffee
+371,6885,monthly,,2024-11-19,2025-01-15,too expensive
+372,2614,monthly,,2024-11-20,2025-11-20,too much coffee
+373,1806,monthly,,2024-11-22,,
+374,307,monthly,,2024-11-23,,
+375,891,monthly,,2024-11-23,2026-05-14,other
+376,3904,biweekly,,2024-11-24,,
+377,6112,monthly,,2024-11-24,2025-01-15,other
+378,88,monthly,,2024-11-25,2026-04-19,quality
+379,1492,monthly,,2024-11-25,,
+380,2200,biweekly,,2024-11-25,2025-02-22,too expensive
+381,1076,monthly,,2024-11-26,,
+382,1683,biweekly,,2024-11-26,2025-05-19,switched brands
+383,3687,biweekly,,2024-11-27,2025-01-26,too much coffee
+384,6038,monthly,,2024-11-27,2026-05-18,other
+385,485,monthly,,2024-11-28,2025-03-25,too expensive
+386,246,monthly,,2024-11-29,2025-06-29,too much coffee
+387,2373,monthly,,2024-11-30,2025-05-26,too expensive
+388,2927,monthly,,2024-11-30,2026-05-24,quality
+389,3022,biweekly,,2024-11-30,,
+390,5921,monthly,,2024-11-30,,
+391,583,monthly,,2024-12-01,2025-02-25,too expensive
+392,761,monthly,,2024-12-01,2026-05-30,moving
+393,6784,biweekly,,2024-12-02,2026-01-29,too expensive
+394,5071,monthly,,2024-12-03,,
+395,5350,monthly,,2024-12-03,2025-08-27,switched brands
+396,5709,monthly,,2024-12-04,2026-03-03,moving
+397,2058,monthly,,2024-12-05,2025-11-01,too expensive
+398,5104,monthly,,2024-12-05,2025-06-27,switched brands
+399,1211,monthly,,2024-12-06,2025-07-28,other
+400,5075,monthly,,2024-12-09,,
+401,235,biweekly,,2024-12-10,,
+402,812,monthly,,2024-12-10,,
+403,4009,monthly,,2024-12-11,2025-07-05,quality
+404,33,monthly,,2024-12-12,2025-06-12,too much coffee
+405,3055,monthly,,2024-12-12,2026-02-04,switched brands
+406,6893,monthly,,2024-12-13,,
+407,2217,monthly,,2024-12-14,,
+408,3514,biweekly,,2024-12-14,2026-03-11,moving
+409,6076,monthly,,2024-12-14,2025-06-11,too expensive
+410,563,monthly,,2024-12-15,,
+411,1818,monthly,,2024-12-15,2026-02-09,switched brands
+412,2185,monthly,,2024-12-15,2026-01-11,too expensive
+413,5347,monthly,,2024-12-15,2025-07-09,quality
+414,2148,monthly,,2024-12-16,,
+415,2175,monthly,,2024-12-16,2026-03-16,too much coffee
+416,6570,monthly,,2024-12-16,,
+417,6943,monthly,,2024-12-16,,
+418,4694,biweekly,,2024-12-17,2025-03-13,too expensive
+419,5227,monthly,,2024-12-17,2026-05-17,too much coffee
+420,1181,monthly,,2024-12-18,,
+421,1936,monthly,,2024-12-18,,
+422,2003,monthly,,2024-12-18,,
+423,4250,biweekly,,2024-12-18,,
+424,1322,monthly,,2024-12-19,,
+425,3743,monthly,,2024-12-19,2025-05-13,quality
+426,5563,monthly,,2024-12-19,2025-09-10,other
+427,843,monthly,,2024-12-21,,
+428,5058,monthly,,2024-12-21,2025-04-13,other
+429,5754,monthly,,2024-12-21,2025-06-13,other
+430,5668,biweekly,,2024-12-23,,
+431,3280,monthly,,2024-12-24,,
+432,4792,monthly,,2024-12-24,2025-03-21,too expensive
+433,2326,monthly,,2024-12-25,2025-08-16,other
+434,3268,monthly,,2024-12-25,2025-10-24,moving
+435,6070,monthly,,2024-12-25,2025-11-22,too expensive
+436,372,monthly,,2024-12-26,2025-04-21,quality
+437,73,monthly,,2024-12-27,,
+438,4208,monthly,,2024-12-27,2025-06-19,other
+439,4805,monthly,,2024-12-27,,
+440,5093,monthly,,2024-12-27,2025-08-23,too expensive
+441,6188,monthly,,2024-12-27,2025-07-20,switched brands
+442,1409,monthly,,2024-12-28,2025-04-25,too expensive
+443,1102,monthly,,2024-12-30,2025-11-24,quality
+444,5300,monthly,,2024-12-30,,
+445,5722,monthly,,2024-12-30,2025-06-26,too expensive
+446,571,biweekly,,2024-12-31,,
+447,5076,monthly,,2024-12-31,,
+448,1869,monthly,,2025-01-01,2025-03-01,too much coffee
+449,4136,monthly,,2025-01-01,,
+450,718,biweekly,,2025-01-02,,
+451,5041,monthly,,2025-01-02,2025-05-31,moving
+452,6180,monthly,,2025-01-02,2025-05-25,other
+453,6535,biweekly,,2025-01-02,2025-06-02,too much coffee
+454,1462,monthly,,2025-01-03,2026-04-24,other
+455,2562,monthly,,2025-01-03,2025-02-27,too expensive
+456,2496,monthly,,2025-01-04,2025-03-01,moving
+457,1029,monthly,,2025-01-05,,
+458,4414,monthly,,2025-01-05,,
+459,5052,monthly,,2025-01-05,2025-07-29,switched brands
+460,2929,monthly,,2025-01-06,,
+461,2987,monthly,,2025-01-06,,
+462,5788,monthly,,2025-01-06,,
+463,5154,monthly,,2025-01-07,2025-11-28,other
+464,6840,monthly,,2025-01-08,2025-10-05,moving
+465,3664,biweekly,,2025-01-10,2025-09-05,quality
+466,1095,monthly,,2025-01-11,,
+467,2226,monthly,,2025-01-11,2025-09-10,too much coffee
+468,2921,biweekly,,2025-01-13,,
+469,6075,monthly,,2025-01-13,2025-04-04,other
+470,6433,biweekly,,2025-01-14,2026-03-13,too much coffee
+471,72,monthly,,2025-01-15,,
+472,4594,monthly,,2025-01-15,2025-05-06,other
+473,6363,monthly,,2025-01-15,,
+474,5425,monthly,,2025-01-16,2026-05-13,moving
+475,2873,biweekly,,2025-01-17,2026-03-13,too expensive
+476,5609,monthly,,2025-01-18,,
+477,6650,biweekly,,2025-01-18,2025-11-10,switched brands
+478,6447,monthly,,2025-01-19,,
+479,6717,monthly,,2025-01-20,2026-02-15,quality
+480,2998,monthly,,2025-01-23,,
+481,558,monthly,,2025-01-24,2025-10-17,switched brands
+482,4483,monthly,,2025-01-24,,
+483,4889,biweekly,,2025-01-24,2025-09-17,switched brands
+484,3339,monthly,,2025-01-26,2025-11-23,moving
+485,3653,monthly,,2025-01-26,,
+486,4241,monthly,,2025-01-26,2025-02-26,too much coffee
+487,5225,biweekly,,2025-01-26,2025-04-23,too expensive
+488,556,monthly,,2025-01-27,2025-07-24,too expensive
+489,784,monthly,,2025-01-27,2025-03-24,too expensive
+490,4542,monthly,,2025-01-27,2025-08-22,quality
+491,4489,monthly,,2025-01-28,2025-05-19,other
+492,4990,monthly,,2025-01-28,2025-06-23,quality
+493,2350,biweekly,,2025-01-30,,
+494,2907,monthly,,2025-01-30,2025-02-22,quality
+495,3031,monthly,,2025-01-31,2025-05-28,too expensive
+496,4127,monthly,,2025-01-31,2025-11-29,too much coffee
+497,4759,monthly,,2025-01-31,2026-06-24,quality
+498,2594,monthly,,2025-02-01,,
+499,2727,monthly,,2025-02-01,,
+500,4212,monthly,,2025-02-01,2025-12-30,moving
+501,1474,monthly,,2025-02-02,2025-11-25,switched brands
+502,2416,monthly,,2025-02-02,2025-08-24,other
+503,4294,monthly,,2025-02-03,2026-04-02,too much coffee
+504,5319,monthly,,2025-02-03,2025-11-01,moving
+505,5396,monthly,,2025-02-03,2025-10-25,other
+506,5720,biweekly,,2025-02-03,,
+507,6815,biweekly,,2025-02-03,2025-03-30,too expensive
+508,2828,monthly,,2025-02-04,2026-04-26,switched brands
+509,6728,monthly,,2025-02-04,2025-11-29,quality
+510,2342,monthly,,2025-02-07,2025-06-05,moving
+511,2357,monthly,,2025-02-07,2025-04-03,too expensive
+512,2765,monthly,,2025-02-08,2026-01-06,moving
+513,5731,monthly,,2025-02-08,,
+514,2115,monthly,,2025-02-09,,
+515,1194,monthly,,2025-02-10,2025-04-01,other
+516,3911,monthly,,2025-02-10,2025-09-10,too much coffee
+517,4322,monthly,,2025-02-11,2025-06-02,other
+518,6771,monthly,,2025-02-11,,
+519,1144,monthly,,2025-02-12,,
+520,3496,monthly,,2025-02-12,2026-06-06,quality
+521,6004,monthly,,2025-02-12,,
+522,5188,monthly,,2025-02-14,,
+523,3617,biweekly,,2025-02-15,2025-10-09,switched brands
+524,6924,biweekly,,2025-02-15,2026-01-14,moving
+525,6491,monthly,,2025-02-16,2025-08-10,quality
+526,4444,monthly,,2025-02-18,2026-03-11,switched brands
+527,1416,monthly,,2025-02-19,2025-03-15,too expensive
+528,4448,monthly,,2025-02-19,2025-04-13,switched brands
+529,1328,monthly,,2025-02-22,2025-05-17,quality
+530,2780,monthly,,2025-02-23,2025-09-22,too much coffee
+531,599,monthly,,2025-02-24,2026-04-17,switched brands
+532,3103,monthly,,2025-02-24,2025-07-20,too expensive
+533,2170,biweekly,,2025-02-25,2026-04-17,other
+534,2654,biweekly,,2025-02-25,2025-04-23,moving
+535,4882,monthly,,2025-02-25,,
+536,4893,biweekly,,2025-02-25,2025-11-17,other
+537,483,monthly,,2025-02-26,,
+538,1278,monthly,,2025-02-26,2025-03-22,too expensive
+539,4900,monthly,,2025-02-26,,
+540,1882,monthly,,2025-02-27,2026-02-22,quality
+541,2953,monthly,,2025-02-27,,
+542,4030,biweekly,,2025-02-27,2025-09-20,switched brands
+543,2396,monthly,,2025-02-28,2025-12-20,other
+544,2529,monthly,,2025-02-28,,
+545,6027,monthly,,2025-02-28,2026-05-21,switched brands
+546,243,monthly,,2025-03-01,2025-08-30,moving
+547,4231,monthly,,2025-03-01,2025-12-01,too much coffee
+548,4394,monthly,,2025-03-01,2026-01-26,quality
+549,959,monthly,,2025-03-02,,
+550,1919,monthly,,2025-03-03,2026-02-26,quality
+551,2831,monthly,,2025-03-04,,
+552,5638,monthly,,2025-03-04,2025-11-01,moving
+553,3474,monthly,,2025-03-05,2025-06-26,other
+554,5005,monthly,,2025-03-07,2025-03-30,other
+555,5156,monthly,,2025-03-07,,
+556,5766,monthly,,2025-03-07,2025-12-30,other
+557,1748,biweekly,,2025-03-08,,
+558,3805,monthly,,2025-03-08,,
+559,5133,monthly,,2025-03-08,,
+560,931,monthly,,2025-03-09,2025-06-06,too expensive
+561,1864,monthly,,2025-03-09,2025-06-07,moving
+562,6037,monthly,,2025-03-09,2025-12-07,moving
+563,1584,monthly,,2025-03-10,,
+564,1685,monthly,,2025-03-11,2026-02-06,quality
+565,2662,biweekly,,2025-03-11,2025-07-11,too much coffee
+566,3261,monthly,,2025-03-11,,
+567,5704,biweekly,,2025-03-12,2025-11-12,too much coffee
+568,6238,monthly,,2025-03-12,2025-11-05,switched brands
+569,6742,monthly,,2025-03-13,,
+570,1445,monthly,,2025-03-15,2025-08-09,quality
+571,2652,monthly,,2025-03-15,2026-02-10,quality
+572,4175,monthly,,2025-03-15,2026-01-07,other
+573,5063,monthly,,2025-03-15,,
+574,849,monthly,,2025-03-17,,
+575,1439,monthly,,2025-03-17,2025-11-15,moving
+576,6565,biweekly,,2025-03-18,,
+577,4319,biweekly,,2025-03-19,2025-05-14,quality
+578,5684,monthly,,2025-03-19,2025-07-19,too much coffee
+579,2515,monthly,,2025-03-20,2025-08-19,too much coffee
+580,2866,biweekly,,2025-03-20,2025-10-16,too expensive
+581,5896,monthly,,2025-03-20,2025-07-13,switched brands
+582,3091,monthly,,2025-03-21,,
+583,3086,monthly,,2025-03-22,2025-10-21,too much coffee
+584,3654,monthly,,2025-03-22,,
+585,5630,monthly,,2025-03-25,,
+586,216,monthly,,2025-03-27,2025-06-19,switched brands
+587,3015,monthly,,2025-03-27,2025-06-21,switched brands
+588,1531,monthly,,2025-03-28,2025-06-24,too expensive
+589,1541,monthly,,2025-03-29,,
+590,5056,biweekly,,2025-03-29,2025-11-25,too expensive
+591,1510,monthly,,2025-03-30,2026-04-25,quality
+592,5273,biweekly,,2025-03-30,2025-04-23,switched brands
+593,965,monthly,,2025-03-31,,
+594,1644,monthly,,2025-04-01,,
+595,4223,monthly,,2025-04-01,2025-11-26,quality
+596,6810,biweekly,,2025-04-01,2025-05-31,moving
+597,437,monthly,,2025-04-02,2025-07-26,switched brands
+598,870,monthly,,2025-04-02,,
+599,971,monthly,,2025-04-03,,
+600,6154,monthly,,2025-04-03,,
+601,1115,monthly,,2025-04-04,,
+602,2758,biweekly,,2025-04-04,,
+603,312,monthly,,2025-04-06,2025-11-06,too much coffee
+604,1432,monthly,,2025-04-06,2025-11-02,too expensive
+605,26,monthly,,2025-04-07,2025-11-28,other
+606,2951,monthly,,2025-04-09,,
+607,1161,monthly,,2025-04-10,,
+608,5867,monthly,,2025-04-10,2025-12-01,other
+609,6442,biweekly,,2025-04-10,,
+610,4309,monthly,,2025-04-11,2025-05-06,quality
+611,5651,monthly,,2025-04-11,2025-10-02,other
+612,5810,monthly,,2025-04-11,,
+613,630,monthly,,2025-04-13,,
+614,1841,monthly,,2025-04-13,2025-05-08,quality
+615,6114,biweekly,,2025-04-15,,
+616,4663,monthly,,2025-04-16,,
+617,6196,monthly,,2025-04-16,2026-02-16,too much coffee
+618,1958,biweekly,,2025-04-17,2025-06-08,other
+619,140,monthly,,2025-04-18,2026-03-16,moving
+620,2733,monthly,,2025-04-18,,
+621,3139,monthly,,2025-04-19,,
+622,4025,monthly,,2025-04-19,2025-05-15,too expensive
+623,6582,monthly,,2025-04-20,,
+624,109,monthly,,2025-04-21,2025-09-15,switched brands
+625,2335,biweekly,,2025-04-21,,
+626,6723,monthly,,2025-04-22,2025-07-14,other
+627,1776,monthly,,2025-04-24,2026-03-22,moving
+628,4096,monthly,,2025-04-24,,
+629,5734,monthly,,2025-04-24,,
+630,214,monthly,,2025-04-25,2025-05-20,quality
+631,365,monthly,,2025-04-27,2025-05-18,other
+632,2905,monthly,,2025-04-27,,
+633,5195,monthly,,2025-04-27,,
+634,5614,monthly,,2025-04-27,,
+635,1585,biweekly,,2025-04-28,2025-08-25,too expensive
+636,4283,biweekly,,2025-04-28,2026-06-25,too expensive
+637,2684,biweekly,,2025-04-29,,
+638,6141,biweekly,,2025-04-29,,
+639,2330,monthly,,2025-04-30,,
+640,3537,monthly,,2025-04-30,2026-04-22,switched brands
+641,3765,monthly,,2025-04-30,,
+642,3834,biweekly,,2025-04-30,,
+643,4778,biweekly,,2025-04-30,2025-06-21,other
+644,6841,biweekly,,2025-04-30,2025-11-23,switched brands
+645,1696,monthly,,2025-05-01,2025-12-23,other
+646,2603,biweekly,,2025-05-02,,
+647,2919,monthly,,2025-05-02,2025-06-23,other
+648,3512,monthly,,2025-05-02,2026-03-24,other
+649,5497,monthly,,2025-05-04,2025-12-26,other
+650,5910,monthly,,2025-05-04,,
+651,4228,monthly,,2025-05-05,,
+652,4785,monthly,,2025-05-05,2025-07-28,other
+653,5580,monthly,,2025-05-05,2026-01-27,other
+654,1674,monthly,,2025-05-06,2025-12-06,too much coffee
+655,2979,monthly,,2025-05-06,,
+656,4921,monthly,,2025-05-06,2026-04-30,switched brands
+657,5417,biweekly,,2025-05-06,,
+658,611,monthly,,2025-05-07,2026-04-28,other
+659,2922,biweekly,,2025-05-07,,
+660,3676,monthly,,2025-05-07,2026-01-05,moving
+661,1988,monthly,,2025-05-08,,
+662,2315,monthly,,2025-05-09,2026-01-04,quality
+663,5022,monthly,,2025-05-10,2025-11-01,other
+664,5688,monthly,,2025-05-10,,
+665,6579,monthly,,2025-05-10,,
+666,2469,monthly,,2025-05-11,2025-08-04,switched brands
+667,3495,monthly,,2025-05-11,,
+668,5385,monthly,,2025-05-11,2025-07-02,other
+669,963,monthly,,2025-05-12,2025-11-09,moving
+670,2518,biweekly,,2025-05-12,,
+671,4050,biweekly,,2025-05-12,,
+672,5585,monthly,,2025-05-12,2026-06-12,too much coffee
+673,1798,monthly,,2025-05-13,,
+674,3846,monthly,,2025-05-13,,
+675,4352,monthly,,2025-05-13,,
+676,6969,monthly,,2025-05-13,,
+677,1965,monthly,,2025-05-14,2026-05-09,quality
+678,4065,monthly,,2025-05-14,2025-06-07,switched brands
+679,4816,monthly,,2025-05-14,2026-01-13,too much coffee
+680,1021,monthly,,2025-05-15,,
+681,4620,biweekly,,2025-05-15,2025-08-08,switched brands
+682,5211,biweekly,,2025-05-15,,
+683,6882,biweekly,,2025-05-15,2026-03-15,too much coffee
+684,504,monthly,,2025-05-16,2025-09-12,too expensive
+685,5829,biweekly,,2025-05-16,,
+686,6474,monthly,,2025-05-16,2025-07-14,moving
+687,1152,monthly,,2025-05-17,2025-07-17,too much coffee
+688,3630,monthly,,2025-05-17,2025-09-14,too expensive
+689,5260,monthly,,2025-05-17,,
+690,1478,monthly,,2025-05-18,2026-04-09,other
+691,3428,monthly,,2025-05-18,,
+692,382,biweekly,,2025-05-19,,
+693,6889,monthly,,2025-05-20,2025-11-16,too expensive
+694,2720,monthly,,2025-05-22,2025-12-22,too much coffee
+695,5461,monthly,,2025-05-22,2026-04-22,too much coffee
+696,3387,monthly,,2025-05-23,2025-07-16,switched brands
+697,947,monthly,,2025-05-24,,
+698,3441,monthly,,2025-05-24,,
+699,1253,monthly,,2025-05-25,,
+700,6408,monthly,,2025-05-26,,
+701,2257,monthly,,2025-05-27,2026-01-27,too much coffee
+702,6345,monthly,,2025-05-27,2025-06-21,switched brands
+703,4471,biweekly,,2025-05-28,,
+704,5874,monthly,,2025-05-30,2025-07-26,too expensive
+705,4308,biweekly,,2025-05-31,,
+706,4902,monthly,,2025-05-31,,
+707,5262,monthly,,2025-05-31,2025-11-28,moving
+708,90,monthly,,2025-06-01,,
+709,711,monthly,,2025-06-01,2025-10-30,moving
+710,1812,monthly,,2025-06-01,2025-12-24,other
+711,3012,monthly,,2025-06-01,,
+712,5422,monthly,,2025-06-01,,
+713,6432,monthly,,2025-06-01,,
+714,564,monthly,,2025-06-04,,
+715,6485,monthly,,2025-06-05,,
+716,584,monthly,,2025-06-06,,
+717,887,monthly,,2025-06-07,2025-09-07,too much coffee
+718,6891,biweekly,,2025-06-08,2025-06-30,other
+719,3237,monthly,,2025-06-09,,
+720,4287,monthly,,2025-06-09,,
+721,1124,monthly,,2025-06-10,,
+722,6013,monthly,,2025-06-10,,
+723,3645,biweekly,,2025-06-11,,
+724,6119,monthly,,2025-06-11,,
+725,2781,biweekly,,2025-06-12,2025-11-09,moving
+726,3330,monthly,,2025-06-12,,
+727,4835,monthly,,2025-06-15,2026-03-09,quality
+728,4196,monthly,,2025-06-17,,
+729,4333,monthly,,2025-06-17,,
+730,5356,biweekly,,2025-06-18,2026-04-14,too expensive
+731,6998,monthly,,2025-06-18,2025-09-14,too expensive
+732,6083,biweekly,,2025-06-19,2025-07-18,too much coffee
+733,5571,monthly,,2025-06-20,,
+734,1140,monthly,,2025-06-21,2026-02-15,quality
+735,6117,monthly,,2025-06-21,,
+736,2619,biweekly,,2025-06-23,2026-04-16,switched brands
+737,4933,biweekly,,2025-06-23,,
+738,6153,monthly,,2025-06-23,,
+739,6676,monthly,,2025-06-24,,
+740,3194,biweekly,,2025-06-25,,
+741,3238,monthly,,2025-06-25,2026-05-22,too expensive
+742,2243,monthly,,2025-06-26,,
+743,6698,monthly,,2025-06-26,2025-10-21,quality
+744,1851,monthly,,2025-06-28,2026-02-24,too expensive
+745,3337,monthly,,2025-06-28,2026-02-25,moving
+746,5219,biweekly,,2025-06-28,2026-02-20,other
+747,6483,monthly,,2025-06-30,2025-12-26,too expensive
+748,2958,monthly,,2025-07-01,2025-12-29,too expensive
+749,716,monthly,,2025-07-02,,
+750,5042,monthly,,2025-07-02,,
+751,6093,monthly,,2025-07-02,,
+752,1842,monthly,,2025-07-03,,
+753,4974,monthly,,2025-07-05,,
+754,6552,monthly,,2025-07-05,2025-12-29,switched brands
+755,6994,biweekly,,2025-07-05,,
+756,924,monthly,,2025-07-06,2025-08-06,too much coffee
+757,5565,monthly,,2025-07-06,,
+758,6042,monthly,,2025-07-06,2026-04-30,quality
+759,1506,biweekly,,2025-07-08,2025-10-31,other
+760,1955,monthly,,2025-07-08,,
+761,2500,biweekly,,2025-07-08,2025-08-05,moving
+762,3556,monthly,,2025-07-08,2026-03-01,switched brands
+763,4996,monthly,,2025-07-08,2026-02-08,too much coffee
+764,397,monthly,,2025-07-10,,
+765,5904,monthly,,2025-07-11,2026-06-08,too expensive
+766,547,monthly,,2025-07-12,2026-02-09,moving
+767,1622,monthly,,2025-07-12,2026-02-03,other
+768,1630,monthly,,2025-07-12,,
+769,6695,monthly,,2025-07-13,,
+770,232,monthly,,2025-07-14,2026-04-06,other
+771,2017,monthly,,2025-07-14,,
+772,2339,monthly,,2025-07-14,,
+773,5003,monthly,,2025-07-14,2025-11-14,too much coffee
+774,4627,monthly,,2025-07-15,2025-12-13,moving
+775,5414,monthly,,2025-07-15,,
+776,6478,monthly,,2025-07-15,2026-03-07,switched brands
+777,2036,monthly,,2025-07-16,,
+778,2999,monthly,,2025-07-16,,
+779,6272,monthly,,2025-07-16,,
+780,299,biweekly,,2025-07-18,2026-01-10,other
+781,886,monthly,,2025-07-18,2025-09-16,moving
+782,2057,monthly,,2025-07-18,2026-03-14,too expensive
+783,4392,monthly,,2025-07-18,2025-08-15,too expensive
+784,6185,monthly,,2025-07-18,,
+785,588,monthly,,2025-07-19,2025-10-18,moving
+786,4607,monthly,,2025-07-19,,
+787,6563,monthly,,2025-07-20,,
+788,2155,biweekly,,2025-07-21,,
+789,1977,biweekly,,2025-07-22,,
+790,2916,monthly,,2025-07-22,,
+791,2455,monthly,,2025-07-23,,
+792,3655,monthly,,2025-07-24,,
+793,3817,biweekly,,2025-07-26,,
+794,5328,monthly,,2025-07-26,,
+795,4244,monthly,,2025-07-27,2025-10-26,too much coffee
+796,4487,monthly,,2025-07-28,,
+797,4323,monthly,,2025-07-29,,
+798,1048,monthly,,2025-07-30,,
+799,1066,monthly,,2025-07-30,2026-03-26,too expensive
+800,4422,monthly,,2025-07-30,2025-12-25,quality
+801,4814,monthly,,2025-07-30,2025-12-29,too much coffee
+802,5705,monthly,,2025-07-30,2026-06-22,other
+803,1214,biweekly,,2025-07-31,,
+804,5371,monthly,,2025-08-02,2026-04-24,other
+805,893,monthly,,2025-08-03,,
+806,1621,monthly,,2025-08-03,,
+807,1710,monthly,,2025-08-03,,
+808,4120,biweekly,,2025-08-03,,
+809,1379,monthly,,2025-08-04,,
+810,2107,monthly,,2025-08-06,,
+811,3688,monthly,,2025-08-06,,
+812,2556,monthly,,2025-08-07,,
+813,4362,monthly,,2025-08-08,,
+814,6164,biweekly,,2025-08-08,,
+815,2260,monthly,,2025-08-09,2026-05-01,other
+816,3124,biweekly,,2025-08-09,,
+817,4876,biweekly,,2025-08-09,2025-09-04,quality
+818,2451,monthly,,2025-08-10,2026-01-01,other
+819,2613,monthly,,2025-08-10,,
+820,900,monthly,,2025-08-11,2026-02-04,switched brands
+821,2454,monthly,,2025-08-11,,
+822,3089,biweekly,,2025-08-11,2025-10-08,too expensive
+823,4303,monthly,,2025-08-11,2026-05-08,too expensive
+824,5479,biweekly,,2025-08-11,,
+825,6019,monthly,,2025-08-11,,
+826,3802,monthly,,2025-08-12,2026-02-06,quality
+827,5470,biweekly,,2025-08-12,2026-04-10,moving
+828,2693,biweekly,,2025-08-13,2026-03-10,too expensive
+829,3518,monthly,,2025-08-14,,
+830,6276,monthly,,2025-08-14,2025-09-07,switched brands
+831,2008,biweekly,,2025-08-15,2025-09-12,too expensive
+832,1712,monthly,,2025-08-16,,
+833,2295,monthly,,2025-08-16,,
+834,2387,monthly,,2025-08-17,,
+835,3388,monthly,,2025-08-17,,
+836,5763,biweekly,,2025-08-17,,
+837,2379,monthly,,2025-08-18,,
+838,5596,monthly,,2025-08-18,2026-03-18,too much coffee
+839,850,monthly,,2025-08-19,,
+840,3434,biweekly,,2025-08-19,,
+841,4983,monthly,,2025-08-20,2025-09-20,too much coffee
+842,74,monthly,,2025-08-22,2026-02-13,other
+843,6005,biweekly,,2025-08-22,2026-03-21,too much coffee
+844,3105,monthly,,2025-08-23,,
+845,4685,monthly,,2025-08-23,,
+846,5853,biweekly,,2025-08-23,,
+847,6312,monthly,,2025-08-23,,
+848,2023,monthly,,2025-08-24,,
+849,3113,monthly,,2025-08-24,2025-10-21,moving
+850,2632,biweekly,,2025-08-25,2025-10-25,too much coffee
+851,2701,monthly,,2025-08-25,,
+852,777,monthly,,2025-08-26,,
+853,2434,biweekly,,2025-08-26,2026-01-20,switched brands
+854,1294,monthly,,2025-08-28,,
+855,5702,monthly,,2025-08-28,,
+856,5861,monthly,,2025-08-28,,
+857,4556,monthly,,2025-08-29,2026-05-25,too expensive
+858,4770,monthly,,2025-08-29,,
+859,6222,monthly,,2025-08-30,,
+860,1509,monthly,,2025-08-31,,
+861,2992,monthly,,2025-08-31,,
+862,192,monthly,HALFOFF,2025-09-01,2025-12-30,moving
+863,715,monthly,HALFOFF,2025-09-01,2025-10-01,too expensive
+864,735,monthly,HALFOFF,2025-09-01,2026-02-21,other
+865,2868,monthly,HALFOFF,2025-09-01,2026-01-31,too much coffee
+866,4768,monthly,HALFOFF,2025-09-01,2025-09-27,too expensive
+867,4881,monthly,HALFOFF,2025-09-01,2025-10-25,only wanted the discount
+868,27,monthly,HALFOFF,2025-09-02,2025-10-01,too expensive
+869,163,biweekly,HALFOFF,2025-09-02,2025-10-26,only wanted the discount
+870,1303,monthly,HALFOFF,2025-09-02,2025-10-24,too much coffee
+871,4164,monthly,HALFOFF,2025-09-02,2025-10-27,only wanted the discount
+872,5097,monthly,HALFOFF,2025-09-02,2025-09-28,too expensive
+873,5388,monthly,HALFOFF,2025-09-02,2025-09-30,too expensive
+874,4754,monthly,HALFOFF,2025-09-03,2025-10-01,too expensive
+875,5411,monthly,HALFOFF,2025-09-03,2025-10-01,too expensive
+876,6124,monthly,,2025-09-03,2026-02-24,switched brands
+877,6858,monthly,HALFOFF,2025-09-03,2026-02-02,too much coffee
+878,6964,monthly,HALFOFF,2025-09-03,2026-03-30,too expensive
+879,922,monthly,HALFOFF,2025-09-04,2025-10-04,too expensive
+880,2083,monthly,HALFOFF,2025-09-04,2026-04-03,too much coffee
+881,2397,monthly,HALFOFF,2025-09-04,2026-01-31,too expensive
+882,2835,monthly,HALFOFF,2025-09-04,2025-10-29,only wanted the discount
+883,3350,monthly,HALFOFF,2025-09-04,2025-10-27,too much coffee
+884,4765,monthly,HALFOFF,2025-09-04,2025-12-26,other
+885,5538,monthly,,2025-09-04,,
+886,5790,monthly,HALFOFF,2025-09-04,2025-10-02,too expensive
+887,1954,monthly,HALFOFF,2025-09-05,2025-10-27,too much coffee
+888,185,monthly,HALFOFF,2025-09-06,2025-10-29,too much coffee
+889,832,monthly,HALFOFF,2025-09-06,2025-11-02,too expensive
+890,2307,biweekly,,2025-09-06,,
+891,4744,monthly,,2025-09-06,2026-03-28,other
+892,5009,monthly,HALFOFF,2025-09-06,2025-10-03,too expensive
+893,2240,monthly,HALFOFF,2025-09-07,2025-10-31,only wanted the discount
+894,3656,monthly,HALFOFF,2025-09-07,2026-04-05,moving
+895,5433,biweekly,HALFOFF,2025-09-07,2026-03-30,other
+896,482,monthly,HALFOFF,2025-09-08,2025-10-04,too expensive
+897,1038,biweekly,HALFOFF,2025-09-08,2025-11-02,only wanted the discount
+898,1221,monthly,HALFOFF,2025-09-08,2025-11-01,only wanted the discount
+899,2080,monthly,HALFOFF,2025-09-08,2025-10-06,too expensive
+900,2378,monthly,HALFOFF,2025-09-08,2025-11-05,too expensive
+901,3229,monthly,HALFOFF,2025-09-08,2026-03-02,quality
+902,5198,monthly,HALFOFF,2025-09-08,2025-10-06,too expensive
+903,5384,monthly,HALFOFF,2025-09-08,2026-02-01,switched brands
+904,5556,monthly,HALFOFF,2025-09-08,2025-10-08,too expensive
+905,105,biweekly,HALFOFF,2025-09-09,2025-11-03,only wanted the discount
+906,1780,monthly,HALFOFF,2025-09-09,2026-02-05,too expensive
+907,3099,monthly,HALFOFF,2025-09-09,2025-10-08,too expensive
+908,6378,monthly,HALFOFF,2025-09-09,2025-11-01,too much coffee
+909,787,monthly,HALFOFF,2025-09-10,2025-10-01,too much coffee
+910,1744,monthly,HALFOFF,2025-09-10,2025-10-06,too expensive
+911,4182,monthly,HALFOFF,2025-09-10,2025-11-01,too much coffee
+912,6073,monthly,HALFOFF,2025-09-10,2025-10-09,too expensive
+913,6493,monthly,HALFOFF,2025-09-10,2025-11-05,too expensive
+914,1792,monthly,HALFOFF,2025-09-11,2025-11-02,too much coffee
+915,2602,monthly,HALFOFF,2025-09-11,2025-10-10,too expensive
+916,2856,monthly,HALFOFF,2025-09-11,2025-11-04,only wanted the discount
+917,4880,monthly,HALFOFF,2025-09-11,2025-11-04,only wanted the discount
+918,4978,monthly,HALFOFF,2025-09-11,2025-11-10,too expensive
+919,5715,monthly,HALFOFF,2025-09-11,2025-11-06,too expensive
+920,5756,biweekly,HALFOFF,2025-09-11,2025-10-06,too expensive
+921,5764,monthly,HALFOFF,2025-09-11,2026-01-04,switched brands
+922,6736,monthly,HALFOFF,2025-09-11,2025-11-04,only wanted the discount
+923,720,monthly,HALFOFF,2025-09-12,2026-02-07,quality
+924,1127,monthly,HALFOFF,2025-09-12,2026-02-11,moving
+925,3156,monthly,HALFOFF,2025-09-12,2026-06-06,quality
+926,3521,monthly,HALFOFF,2025-09-12,2025-10-12,too expensive
+927,6138,monthly,HALFOFF,2025-09-12,2025-10-10,too expensive
+928,6240,biweekly,HALFOFF,2025-09-12,2026-03-08,too expensive
+929,83,monthly,HALFOFF,2025-09-13,2025-10-10,too expensive
+930,326,monthly,,2025-09-13,,
+931,1867,monthly,HALFOFF,2025-09-13,2025-11-04,too much coffee
+932,2299,monthly,HALFOFF,2025-09-13,2025-11-07,only wanted the discount
+933,2314,monthly,HALFOFF,2025-09-13,2025-10-11,too expensive
+934,3141,monthly,HALFOFF,2025-09-13,2025-11-12,too expensive
+935,3657,monthly,HALFOFF,2025-09-13,2026-03-07,quality
+936,4171,monthly,HALFOFF,2025-09-13,2026-04-09,too expensive
+937,4571,monthly,HALFOFF,2025-09-13,2026-05-12,too much coffee
+938,5047,monthly,HALFOFF,2025-09-13,2025-11-13,too expensive
+939,5873,monthly,HALFOFF,2025-09-13,2025-10-10,too expensive
+940,467,monthly,HALFOFF,2025-09-14,2025-11-07,only wanted the discount
+941,3979,monthly,HALFOFF,2025-09-14,2025-12-09,quality
+942,4348,monthly,,2025-09-14,,
+943,4677,monthly,HALFOFF,2025-09-14,2025-11-07,only wanted the discount
+944,4847,biweekly,HALFOFF,2025-09-14,2025-12-07,switched brands
+945,6051,monthly,HALFOFF,2025-09-14,2026-06-14,too much coffee
+946,6448,monthly,,2025-09-14,,
+947,851,monthly,HALFOFF,2025-09-15,2025-10-11,too expensive
+948,2771,monthly,HALFOFF,2025-09-15,2025-11-07,too much coffee
+949,3120,monthly,HALFOFF,2025-09-15,2025-11-12,too expensive
+950,4621,monthly,HALFOFF,2025-09-15,2026-01-06,other
+951,1546,monthly,HALFOFF,2025-09-16,2025-10-15,too expensive
+952,1568,monthly,HALFOFF,2025-09-16,2025-11-08,too much coffee
+953,2464,biweekly,HALFOFF,2025-09-16,2025-12-09,switched brands
+954,4508,monthly,HALFOFF,2025-09-16,2026-06-08,other
+955,4547,monthly,,2025-09-16,2026-03-13,moving
+956,6000,monthly,HALFOFF,2025-09-16,2025-11-11,too expensive
+957,1550,monthly,HALFOFF,2025-09-17,2025-10-12,too expensive
+958,2074,monthly,HALFOFF,2025-09-17,2025-10-16,too expensive
+959,3258,biweekly,HALFOFF,2025-09-17,2025-12-16,too much coffee
+960,3415,monthly,HALFOFF,2025-09-17,2025-10-14,too expensive
+961,3517,monthly,HALFOFF,2025-09-17,2026-01-08,other
+962,5736,monthly,HALFOFF,2025-09-17,2026-02-16,moving
+963,76,monthly,HALFOFF,2025-09-18,2025-10-18,too expensive
+964,799,monthly,HALFOFF,2025-09-18,2025-10-18,too expensive
+965,2403,monthly,HALFOFF,2025-09-18,2025-10-18,too expensive
+966,3577,monthly,HALFOFF,2025-09-18,2026-01-09,other
+967,6453,monthly,HALFOFF,2025-09-18,2025-10-15,too expensive
+968,1732,monthly,HALFOFF,2025-09-19,2026-05-19,too much coffee
+969,2089,monthly,HALFOFF,2025-09-19,2026-04-10,other
+970,2275,monthly,HALFOFF,2025-09-19,2025-11-12,only wanted the discount
+971,1166,monthly,HALFOFF,2025-09-20,2025-10-18,too expensive
+972,1717,monthly,,2025-09-20,,
+973,3158,monthly,,2025-09-20,,
+974,3708,monthly,HALFOFF,2025-09-20,2026-02-15,quality
+975,4396,monthly,HALFOFF,2025-09-20,2026-05-19,too much coffee
+976,4536,monthly,HALFOFF,2025-09-20,2025-10-12,too much coffee
+977,6236,monthly,HALFOFF,2025-09-20,2026-01-11,other
+978,6635,monthly,HALFOFF,2025-09-20,2025-10-17,too expensive
+979,6854,monthly,HALFOFF,2025-09-20,2025-11-15,too expensive
+980,284,monthly,HALFOFF,2025-09-21,2025-10-17,too expensive
+981,641,monthly,HALFOFF,2025-09-21,2025-10-17,too expensive
+982,916,monthly,HALFOFF,2025-09-21,2025-11-13,too much coffee
+983,992,monthly,HALFOFF,2025-09-21,2025-11-15,only wanted the discount
+984,1545,monthly,HALFOFF,2025-09-21,2025-10-17,too expensive
+985,2010,monthly,HALFOFF,2025-09-21,2026-06-20,too much coffee
+986,4173,monthly,HALFOFF,2025-09-21,2025-11-15,only wanted the discount
+987,6524,monthly,HALFOFF,2025-09-21,2025-10-17,too expensive
+988,6744,monthly,HALFOFF,2025-09-21,2026-02-21,too much coffee
+989,1468,biweekly,HALFOFF,2025-09-22,2026-04-16,switched brands
+990,5367,monthly,HALFOFF,2025-09-22,,
+991,6481,monthly,HALFOFF,2025-09-22,2025-11-14,too much coffee
+992,6973,monthly,HALFOFF,2025-09-22,2025-11-16,only wanted the discount
+993,330,monthly,HALFOFF,2025-09-23,2026-02-19,too expensive
+994,3379,monthly,HALFOFF,2025-09-23,2025-10-22,too expensive
+995,3991,monthly,HALFOFF,2025-09-23,2025-11-16,only wanted the discount
+996,4428,monthly,HALFOFF,2025-09-23,2025-12-18,quality
+997,4946,monthly,HALFOFF,2025-09-23,2026-01-21,moving
+998,5582,monthly,HALFOFF,2025-09-23,2025-10-21,too expensive
+999,6355,monthly,HALFOFF,2025-09-23,2025-10-18,too expensive
+1000,7000,monthly,HALFOFF,2025-09-23,2025-10-19,too expensive
+1001,1046,monthly,HALFOFF,2025-09-24,2025-10-22,too expensive
+1002,1377,monthly,HALFOFF,2025-09-24,2025-11-23,too expensive
+1003,2181,monthly,HALFOFF,2025-09-24,2025-10-21,too expensive
+1004,2978,monthly,HALFOFF,2025-09-24,2025-10-21,too expensive
+1005,3858,monthly,HALFOFF,2025-09-24,2025-11-17,only wanted the discount
+1006,4284,monthly,HALFOFF,2025-09-24,2026-01-20,too expensive
+1007,5187,monthly,HALFOFF,2025-09-24,2025-11-17,only wanted the discount
+1008,5197,monthly,,2025-09-24,,
+1009,6761,biweekly,HALFOFF,2025-09-24,2025-10-20,too expensive
+1010,6834,monthly,HALFOFF,2025-09-24,2025-10-22,too expensive
+1011,6986,monthly,,2025-09-24,,
+1012,828,monthly,HALFOFF,2025-09-25,2025-11-16,too much coffee
+1013,2209,monthly,HALFOFF,2025-09-25,2025-11-20,too expensive
+1014,6541,monthly,HALFOFF,2025-09-25,2026-03-18,switched brands
+1015,1695,monthly,HALFOFF,2025-09-26,,
+1016,3144,monthly,HALFOFF,2025-09-26,2026-04-19,switched brands
+1017,4293,monthly,HALFOFF,2025-09-26,2025-11-18,too much coffee
+1018,4316,monthly,HALFOFF,2025-09-26,2025-10-25,too expensive
+1019,5276,monthly,HALFOFF,2025-09-26,2025-11-19,only wanted the discount
+1020,6785,monthly,HALFOFF,2025-09-26,2025-11-26,too expensive
+1021,2519,monthly,HALFOFF,2025-09-27,2025-11-19,too much coffee
+1022,6664,monthly,HALFOFF,2025-09-27,2026-06-26,too much coffee
+1023,93,monthly,HALFOFF,2025-09-28,2026-06-21,switched brands
+1024,377,monthly,HALFOFF,2025-09-28,2025-11-23,too expensive
+1025,4499,monthly,,2025-09-28,,
+1026,4808,monthly,HALFOFF,2025-09-28,2026-04-23,quality
+1027,6206,monthly,HALFOFF,2025-09-28,2025-11-23,too expensive
+1028,6354,monthly,HALFOFF,2025-09-28,2025-10-25,too expensive
+1029,1489,monthly,HALFOFF,2025-09-29,2025-10-26,too expensive
+1030,4205,monthly,HALFOFF,2025-09-29,2026-02-28,too much coffee
+1031,4453,monthly,HALFOFF,2025-09-29,2025-10-25,too expensive
+1032,4591,monthly,HALFOFF,2025-09-29,2026-01-28,too much coffee
+1033,303,monthly,HALFOFF,2025-09-30,2026-02-19,other
+1034,3252,monthly,HALFOFF,2025-09-30,2025-10-21,too much coffee
+1035,4522,monthly,HALFOFF,2025-09-30,2025-11-24,only wanted the discount
+1036,6501,monthly,HALFOFF,2025-09-30,2025-11-22,too much coffee
+1037,2700,monthly,HALFOFF,2025-10-01,2025-10-29,too expensive
+1038,3824,monthly,,2025-10-01,2026-05-26,switched brands
+1039,5082,monthly,HALFOFF,2025-10-01,2026-02-24,quality
+1040,6006,monthly,HALFOFF,2025-10-01,2025-10-28,too expensive
+1041,6159,monthly,HALFOFF,2025-10-01,2025-10-29,too expensive
+1042,1647,monthly,HALFOFF,2025-10-02,2026-03-24,other
+1043,2639,biweekly,HALFOFF,2025-10-02,2025-10-31,too expensive
+1044,3486,monthly,HALFOFF,2025-10-02,2026-03-28,quality
+1045,3779,monthly,HALFOFF,2025-10-02,2025-11-29,too expensive
+1046,5628,monthly,,2025-10-02,2026-05-24,other
+1047,6542,monthly,HALFOFF,2025-10-02,2026-03-02,too much coffee
+1048,22,monthly,HALFOFF,2025-10-03,2026-02-28,moving
+1049,3816,monthly,HALFOFF,2025-10-03,2025-11-01,too expensive
+1050,4041,monthly,HALFOFF,2025-10-03,2025-11-26,only wanted the discount
+1051,4073,monthly,HALFOFF,2025-10-03,,
+1052,4189,monthly,HALFOFF,2025-10-03,2025-12-01,too expensive
+1053,5085,monthly,HALFOFF,2025-10-03,2025-11-03,too expensive
+1054,1069,monthly,HALFOFF,2025-10-04,2025-11-26,too much coffee
+1055,1082,monthly,HALFOFF,2025-10-04,2026-04-28,quality
+1056,1202,monthly,HALFOFF,2025-10-04,2026-06-27,switched brands
+1057,2447,monthly,HALFOFF,2025-10-04,2026-06-28,quality
+1058,2604,monthly,HALFOFF,2025-10-04,2025-11-02,too expensive
+1059,3787,monthly,HALFOFF,2025-10-04,2025-11-03,too expensive
+1060,4259,monthly,HALFOFF,2025-10-04,2026-01-28,switched brands
+1061,5020,monthly,HALFOFF,2025-10-04,2026-05-31,too expensive
+1062,5529,monthly,HALFOFF,2025-10-04,2025-12-26,other
+1063,6845,monthly,HALFOFF,2025-10-04,2026-03-29,quality
+1064,1277,monthly,,2025-10-05,,
+1065,4378,biweekly,HALFOFF,2025-10-05,2025-11-29,only wanted the discount
+1066,6150,monthly,HALFOFF,2025-10-06,2025-12-03,too expensive
+1067,6871,monthly,HALFOFF,2025-10-06,2026-01-06,too much coffee
+1068,788,monthly,HALFOFF,2025-10-07,2025-11-05,too expensive
+1069,1990,monthly,HALFOFF,2025-10-07,2025-11-28,too much coffee
+1070,2827,monthly,HALFOFF,2025-10-07,2026-02-06,too much coffee
+1071,3437,monthly,HALFOFF,2025-10-07,2026-01-03,too expensive
+1072,3721,monthly,HALFOFF,2025-10-07,2025-11-05,too expensive
+1073,3988,monthly,HALFOFF,2025-10-07,,
+1074,3890,monthly,HALFOFF,2025-10-08,2025-12-01,only wanted the discount
+1075,4423,monthly,HALFOFF,2025-10-08,2026-02-05,too expensive
+1076,4953,biweekly,HALFOFF,2025-10-08,2025-11-06,too expensive
+1077,6293,monthly,HALFOFF,2025-10-08,2026-06-30,switched brands
+1078,616,monthly,HALFOFF,2025-10-09,2025-11-01,too much coffee
+1079,1092,monthly,HALFOFF,2025-10-09,2026-05-04,quality
+1080,1770,monthly,HALFOFF,2025-10-09,2025-11-06,too expensive
+1081,4046,monthly,HALFOFF,2025-10-09,2025-11-08,too expensive
+1082,6480,monthly,,2025-10-09,2025-12-09,too much coffee
+1083,6716,monthly,,2025-10-09,2025-10-31,other
+1084,6958,monthly,HALFOFF,2025-10-09,2025-12-01,too much coffee
+1085,809,monthly,,2025-10-10,2025-11-02,other
+1086,1816,monthly,HALFOFF,2025-10-10,2025-12-05,too expensive
+1087,2020,biweekly,HALFOFF,2025-10-10,,
+1088,2228,monthly,HALFOFF,2025-10-10,2025-12-05,too expensive
+1089,2430,monthly,HALFOFF,2025-10-10,2026-04-06,too expensive
+1090,2579,monthly,,2025-10-10,,
+1091,2584,monthly,HALFOFF,2025-10-10,2025-12-03,only wanted the discount
+1092,3145,monthly,,2025-10-10,,
+1093,4393,monthly,HALFOFF,2025-10-10,2025-12-04,only wanted the discount
+1094,6936,monthly,HALFOFF,2025-10-10,2025-12-05,too expensive
+1095,1155,monthly,HALFOFF,2025-10-11,2025-11-09,too expensive
+1096,1320,monthly,HALFOFF,2025-10-11,2025-12-05,only wanted the discount
+1097,1963,monthly,HALFOFF,2025-10-11,2026-01-02,other
+1098,2462,monthly,HALFOFF,2025-10-11,2025-11-08,too expensive
+1099,5077,monthly,HALFOFF,2025-10-11,2026-05-09,moving
+1100,5229,monthly,,2025-10-11,2026-05-04,switched brands
+1101,5892,monthly,,2025-10-11,,
+1102,6326,biweekly,HALFOFF,2025-10-11,2025-11-11,too expensive
+1103,6652,monthly,HALFOFF,2025-10-11,2025-11-11,too expensive
+1104,6786,monthly,,2025-10-11,2026-04-11,too much coffee
+1105,871,monthly,HALFOFF,2025-10-12,2026-01-12,too much coffee
+1106,1240,monthly,HALFOFF,2025-10-12,2026-03-03,other
+1107,2016,monthly,HALFOFF,2025-10-12,2026-06-11,too much coffee
+1108,2576,monthly,HALFOFF,2025-10-12,2026-02-10,moving
+1109,3077,monthly,HALFOFF,2025-10-12,2025-11-08,too expensive
+1110,3335,monthly,HALFOFF,2025-10-12,2025-12-03,too much coffee
+1111,4181,monthly,HALFOFF,2025-10-12,2026-02-03,other
+1112,4372,monthly,,2025-10-12,,
+1113,4865,monthly,,2025-10-12,2026-06-05,switched brands
+1114,4891,monthly,HALFOFF,2025-10-12,2026-03-04,other
+1115,5936,biweekly,HALFOFF,2025-10-12,2025-11-12,too expensive
+1116,6269,monthly,HALFOFF,2025-10-12,2025-12-03,too much coffee
+1117,41,monthly,,2025-10-13,,
+1118,1057,monthly,HALFOFF,2025-10-13,2025-12-05,too much coffee
+1119,1160,monthly,HALFOFF,2025-10-13,2025-12-06,only wanted the discount
+1120,1734,monthly,,2025-10-13,,
+1121,4217,monthly,HALFOFF,2025-10-13,2025-12-06,only wanted the discount
+1122,4818,monthly,HALFOFF,2025-10-13,2025-11-13,too expensive
+1123,4887,monthly,HALFOFF,2025-10-13,2026-02-12,too much coffee
+1124,6672,monthly,HALFOFF,2025-10-13,2025-12-08,too expensive
+1125,128,monthly,HALFOFF,2025-10-14,2025-11-12,too expensive
+1126,847,monthly,HALFOFF,2025-10-14,2025-12-08,only wanted the discount
+1127,1893,monthly,HALFOFF,2025-10-14,2025-11-14,too expensive
+1128,4128,monthly,HALFOFF,2025-10-14,2025-11-13,too expensive
+1129,6062,monthly,HALFOFF,2025-10-14,2026-04-08,switched brands
+1130,6642,monthly,HALFOFF,2025-10-14,2025-12-08,only wanted the discount
+1131,1071,monthly,,2025-10-15,,
+1132,4402,monthly,HALFOFF,2025-10-15,2025-12-07,too much coffee
+1133,6152,monthly,HALFOFF,2025-10-15,2025-12-06,too much coffee
+1134,6338,monthly,HALFOFF,2025-10-15,2026-06-13,moving
+1135,517,monthly,HALFOFF,2025-10-16,2025-12-13,too expensive
+1136,1193,monthly,HALFOFF,2025-10-16,2026-04-15,moving
+1137,1234,monthly,,2025-10-16,,
+1138,2539,monthly,HALFOFF,2025-10-16,2026-06-09,switched brands
+1139,3267,monthly,HALFOFF,2025-10-16,2026-04-07,other
+1140,5606,monthly,HALFOFF,2025-10-16,2026-03-14,moving
+1141,62,monthly,,2025-10-17,,
+1142,509,monthly,HALFOFF,2025-10-17,,
+1143,1516,monthly,HALFOFF,2025-10-17,2026-03-14,too expensive
+1144,1805,monthly,,2025-10-17,,
+1145,2527,monthly,HALFOFF,2025-10-17,2026-05-11,quality
+1146,2853,monthly,HALFOFF,2025-10-17,2025-11-17,too expensive
+1147,2945,monthly,HALFOFF,2025-10-17,2026-02-11,switched brands
+1148,4937,monthly,HALFOFF,2025-10-17,2026-04-08,other
+1149,5663,monthly,,2025-10-17,2025-12-15,moving
+1150,810,monthly,HALFOFF,2025-10-18,2025-11-15,too expensive
+1151,1778,monthly,,2025-10-18,2026-06-14,too expensive
+1152,1796,monthly,,2025-10-18,,
+1153,3946,monthly,,2025-10-18,,
+1154,4689,monthly,HALFOFF,2025-10-18,2025-11-17,too expensive
+1155,5172,monthly,HALFOFF,2025-10-18,2026-03-13,quality
+1156,5346,monthly,HALFOFF,2025-10-18,2025-11-16,too expensive
+1157,282,monthly,HALFOFF,2025-10-19,2026-02-16,too expensive
+1158,455,monthly,HALFOFF,2025-10-19,2025-11-15,too expensive
+1159,968,monthly,,2025-10-19,,
+1160,1120,biweekly,,2025-10-19,,
+1161,2319,monthly,HALFOFF,2025-10-19,2025-11-17,too expensive
+1162,2957,monthly,HALFOFF,2025-10-19,2025-12-11,too much coffee
+1163,3929,monthly,HALFOFF,2025-10-19,2026-02-11,other
+1164,5958,monthly,,2025-10-19,,
+1165,6054,monthly,HALFOFF,2025-10-19,2025-12-12,only wanted the discount
+1166,6555,monthly,HALFOFF,2025-10-19,2025-12-13,only wanted the discount
+1167,901,monthly,HALFOFF,2025-10-20,2025-11-11,too much coffee
+1168,2600,monthly,HALFOFF,2025-10-20,2025-12-12,too much coffee
+1169,3659,monthly,HALFOFF,2025-10-20,2025-11-19,too expensive
+1170,4412,monthly,HALFOFF,2025-10-20,2025-11-18,too expensive
+1171,5922,monthly,HALFOFF,2025-10-20,2026-05-11,other
+1172,59,monthly,HALFOFF,2025-10-21,2025-11-21,too expensive
+1173,2292,monthly,HALFOFF,2025-10-21,2025-12-16,too expensive
+1174,2709,monthly,,2025-10-21,2025-11-16,quality
+1175,3984,monthly,HALFOFF,2025-10-21,2025-11-18,too expensive
+1176,6616,monthly,HALFOFF,2025-10-21,2026-03-20,too much coffee
+1177,1824,monthly,HALFOFF,2025-10-22,2025-11-20,too expensive
+1178,2647,monthly,HALFOFF,2025-10-22,2026-06-16,quality
+1179,3264,monthly,HALFOFF,2025-10-22,2026-02-21,too much coffee
+1180,4003,monthly,HALFOFF,2025-10-22,2025-12-15,only wanted the discount
+1181,4129,biweekly,HALFOFF,2025-10-22,2026-04-20,moving
+1182,5061,monthly,HALFOFF,2025-10-22,2025-11-19,too expensive
+1183,6211,monthly,HALFOFF,2025-10-22,2026-03-19,moving
+1184,225,monthly,HALFOFF,2025-10-23,2025-11-19,too expensive
+1185,2842,biweekly,HALFOFF,2025-10-23,2026-04-17,quality
+1186,2997,monthly,HALFOFF,2025-10-23,2026-06-16,switched brands
+1187,3589,monthly,HALFOFF,2025-10-23,2025-11-19,too expensive
+1188,1159,monthly,HALFOFF,2025-10-24,2025-12-16,too much coffee
+1189,2535,monthly,HALFOFF,2025-10-24,2025-11-22,too expensive
+1190,3155,monthly,HALFOFF,2025-10-24,2025-12-17,only wanted the discount
+1191,3224,monthly,HALFOFF,2025-10-24,2025-11-20,too expensive
+1192,3278,monthly,HALFOFF,2025-10-24,2025-12-19,too expensive
+1193,3510,monthly,HALFOFF,2025-10-24,2025-11-24,too expensive
+1194,3667,monthly,HALFOFF,2025-10-24,2025-11-22,too expensive
+1195,4337,monthly,HALFOFF,2025-10-24,2025-12-19,too expensive
+1196,5129,monthly,HALFOFF,2025-10-24,2025-11-20,too expensive
+1197,5712,monthly,,2025-10-24,2025-12-19,quality
+1198,6183,monthly,HALFOFF,2025-10-24,2025-12-15,too much coffee
+1199,1741,monthly,HALFOFF,2025-10-25,2025-12-24,too expensive
+1200,6660,monthly,,2025-10-25,,
+1201,1593,biweekly,HALFOFF,2025-10-26,2025-11-18,too much coffee
+1202,5636,monthly,HALFOFF,2025-10-26,2025-12-17,too much coffee
+1203,557,monthly,,2025-10-27,2025-12-25,moving
+1204,1819,biweekly,HALFOFF,2025-10-27,2026-03-20,switched brands
+1205,1827,monthly,HALFOFF,2025-10-27,2025-11-23,too expensive
+1206,569,monthly,HALFOFF,2025-10-28,2026-04-22,quality
+1207,1062,monthly,HALFOFF,2025-10-28,2025-11-27,too expensive
+1208,1258,monthly,HALFOFF,2025-10-28,2025-11-25,too expensive
+1209,2738,monthly,HALFOFF,2025-10-28,2026-02-27,too much coffee
+1210,3032,monthly,HALFOFF,2025-10-28,2025-12-24,too expensive
+1211,3586,monthly,HALFOFF,2025-10-28,2025-12-22,only wanted the discount
+1212,5131,monthly,HALFOFF,2025-10-28,2025-12-23,too expensive
+1213,5232,monthly,HALFOFF,2025-10-28,2026-03-27,too much coffee
+1214,6504,monthly,HALFOFF,2025-10-28,2025-11-28,too expensive
+1215,4,monthly,HALFOFF,2025-10-29,,
+1216,2030,biweekly,HALFOFF,2025-10-29,2025-11-28,too expensive
+1217,5147,monthly,HALFOFF,2025-10-29,2026-04-20,other
+1218,5293,biweekly,HALFOFF,2025-10-29,2026-03-24,quality
+1219,385,monthly,,2025-10-30,,
+1220,841,monthly,HALFOFF,2025-10-30,2025-11-27,too expensive
+1221,1319,monthly,HALFOFF,2025-10-30,2025-11-27,too expensive
+1222,3599,monthly,HALFOFF,2025-10-30,2025-12-24,only wanted the discount
+1223,4434,monthly,HALFOFF,2025-10-30,2025-11-27,too expensive
+1224,5602,monthly,HALFOFF,2025-10-30,2025-12-24,only wanted the discount
+1225,36,monthly,HALFOFF,2025-10-31,,
+1226,1363,monthly,,2025-10-31,,
+1227,1883,monthly,,2025-10-31,,
+1228,2479,monthly,HALFOFF,2025-10-31,2025-11-26,too expensive
+1229,5355,monthly,HALFOFF,2025-10-31,2025-12-22,too much coffee
+1230,2116,monthly,,2025-11-01,,
+1231,2343,monthly,,2025-11-01,,
+1232,6157,monthly,,2025-11-01,2025-12-24,switched brands
+1233,6497,monthly,,2025-11-01,,
+1234,108,monthly,,2025-11-02,,
+1235,1302,monthly,,2025-11-02,2025-12-01,too much coffee
+1236,4452,monthly,,2025-11-02,,
+1237,4469,monthly,,2025-11-02,,
+1238,3642,monthly,,2025-11-03,,
+1239,2401,biweekly,,2025-11-04,,
+1240,1275,monthly,,2025-11-05,,
+1241,781,monthly,,2025-11-06,,
+1242,5701,monthly,,2025-11-06,2025-12-30,switched brands
+1243,1875,biweekly,,2025-11-07,2026-04-02,quality
+1244,3513,monthly,,2025-11-07,,
+1245,5637,monthly,,2025-11-07,,
+1246,2201,monthly,,2025-11-08,,
+1247,2606,biweekly,,2025-11-08,,
+1248,6283,biweekly,,2025-11-08,,
+1249,6649,monthly,,2025-11-08,,
+1250,3590,monthly,,2025-11-10,,
+1251,4132,monthly,,2025-11-12,2025-12-11,too much coffee
+1252,4697,monthly,,2025-11-14,2026-02-08,quality
+1253,6106,monthly,,2025-11-14,,
+1254,125,monthly,,2025-11-15,,
+1255,2398,monthly,,2025-11-15,2026-03-09,quality
+1256,2675,monthly,,2025-11-19,,
+1257,2981,monthly,,2025-11-19,,
+1258,2731,monthly,,2025-11-20,2026-02-15,quality
+1259,700,monthly,,2025-11-21,2026-04-17,too expensive
+1260,248,monthly,,2025-11-22,2026-02-18,too expensive
+1261,1011,monthly,,2025-11-22,,
+1262,6711,biweekly,,2025-11-22,,
+1263,3786,monthly,,2025-11-23,,
+1264,3913,monthly,,2025-11-25,2026-05-22,too expensive
+1265,1525,monthly,,2025-11-27,2026-03-22,quality
+1266,4222,monthly,,2025-11-27,2025-12-25,moving
+1267,726,monthly,,2025-11-28,2026-01-23,quality
+1268,2918,biweekly,,2025-11-28,2026-05-26,moving
+1269,5106,monthly,,2025-11-28,,
+1270,6863,monthly,,2025-11-28,2026-05-22,quality
+1271,833,monthly,,2025-11-29,,
+1272,852,monthly,,2025-11-29,2026-03-20,other
+1273,5100,monthly,,2025-11-29,,
+1274,6036,monthly,,2025-11-29,2026-04-25,too expensive
+1275,6420,monthly,,2025-11-29,,
+1276,3307,monthly,,2025-11-30,,
+1277,1995,monthly,,2025-12-01,2026-05-29,moving
+1278,5733,monthly,,2025-12-01,,
+1279,3459,monthly,,2025-12-02,,
+1280,4964,monthly,,2025-12-02,,
+1281,2638,monthly,,2025-12-05,,
+1282,5787,monthly,,2025-12-05,,
+1283,2172,biweekly,,2025-12-07,,
+1284,3059,monthly,,2025-12-07,2025-12-29,other
+1285,4101,monthly,,2025-12-07,2026-01-07,too much coffee
+1286,5708,monthly,,2025-12-07,2026-01-29,other
+1287,131,biweekly,,2025-12-08,,
+1288,920,monthly,,2025-12-08,2026-05-03,quality
+1289,3030,biweekly,,2025-12-08,2025-12-31,switched brands
+1290,2452,monthly,,2025-12-09,,
+1291,3227,monthly,,2025-12-09,,
+1292,5504,biweekly,,2025-12-11,,
+1293,2795,monthly,,2025-12-12,,
+1294,285,biweekly,,2025-12-13,2026-05-10,moving
+1295,1916,monthly,,2025-12-15,2026-04-11,too expensive
+1296,3202,monthly,,2025-12-15,,
+1297,4139,monthly,,2025-12-15,2026-01-12,too expensive
+1298,5611,monthly,,2025-12-15,,
+1299,6007,monthly,,2025-12-15,,
+1300,3981,monthly,,2025-12-16,,
+1301,751,monthly,,2025-12-17,,
+1302,3345,monthly,,2025-12-17,,
+1303,6411,monthly,,2025-12-17,,
+1304,154,monthly,,2025-12-19,,
+1305,4200,monthly,,2025-12-19,2026-06-12,switched brands
+1306,6712,biweekly,,2025-12-19,,
+1307,740,monthly,,2025-12-21,,
+1308,3906,monthly,,2025-12-21,,
+1309,215,monthly,,2025-12-22,,
+1310,1236,monthly,,2025-12-22,,
+1311,6439,monthly,,2025-12-22,,
+1312,4679,monthly,,2025-12-23,,
+1313,4148,biweekly,,2025-12-24,2026-01-21,too expensive
+1314,2191,monthly,,2025-12-26,,
+1315,1505,monthly,,2025-12-27,,
+1316,6267,biweekly,,2025-12-27,2026-03-26,too much coffee
+1317,480,monthly,,2025-12-29,,
+1318,1803,monthly,,2025-12-29,2026-02-21,switched brands
+1319,3127,monthly,,2025-12-29,,
+1320,536,monthly,,2025-12-30,,
+1321,1381,monthly,,2025-12-31,2026-05-30,moving
+1322,5074,monthly,,2025-12-31,2026-05-26,quality
+1323,966,biweekly,,2026-01-01,,
+1324,2851,biweekly,,2026-01-01,,
+1325,3226,monthly,,2026-01-01,,
+1326,2283,monthly,,2026-01-02,2026-01-28,quality
+1327,3750,monthly,,2026-01-02,2026-03-24,other
+1328,6962,biweekly,,2026-01-02,,
+1329,2075,monthly,,2026-01-03,,
+1330,2173,biweekly,,2026-01-03,,
+1331,3272,biweekly,,2026-01-03,,
+1332,5139,monthly,,2026-01-03,,
+1333,505,monthly,,2026-01-04,,
+1334,1648,monthly,,2026-01-04,,
+1335,576,monthly,,2026-01-06,,
+1336,5264,monthly,,2026-01-06,2026-04-05,too much coffee
+1337,2223,monthly,,2026-01-08,2026-02-01,switched brands
+1338,5421,monthly,,2026-01-09,2026-03-06,moving
+1339,734,monthly,,2026-01-10,2026-06-04,switched brands
+1340,962,monthly,,2026-01-10,,
+1341,4506,monthly,,2026-01-10,,
+1342,6753,monthly,,2026-01-11,,
+1343,510,monthly,,2026-01-12,,
+1344,5228,monthly,,2026-01-12,,
+1345,4116,biweekly,,2026-01-13,,
+1346,5577,monthly,,2026-01-13,,
+1347,5846,monthly,,2026-01-13,,
+1348,977,monthly,,2026-01-14,2026-04-08,quality
+1349,5799,monthly,,2026-01-14,,
+1350,2555,monthly,,2026-01-15,,
+1351,3795,biweekly,,2026-01-15,2026-06-11,too expensive
+1352,2426,monthly,,2026-01-17,,
+1353,4546,monthly,,2026-01-17,,
+1354,3575,monthly,,2026-01-18,,
+1355,5327,monthly,,2026-01-18,,
+1356,1165,biweekly,,2026-01-20,,
+1357,5401,biweekly,,2026-01-21,,
+1358,4762,monthly,,2026-01-22,,
+1359,6689,biweekly,,2026-01-22,,
+1360,6857,monthly,,2026-01-22,2026-03-15,switched brands
+1361,1658,monthly,,2026-01-24,,
+1362,3355,monthly,,2026-01-24,2026-06-24,too much coffee
+1363,6310,biweekly,,2026-01-24,,
+1364,6704,monthly,,2026-01-24,,
+1365,20,monthly,,2026-01-25,2026-04-18,switched brands
+1366,3962,monthly,,2026-01-25,,
+1367,4633,monthly,,2026-01-25,2026-03-19,quality
+1368,6878,monthly,,2026-01-25,,
+1369,5013,monthly,,2026-01-26,,
+1370,5445,monthly,,2026-01-26,,
+1371,5767,monthly,,2026-01-26,2026-04-19,switched brands
+1372,4059,monthly,,2026-01-27,,
+1373,2278,biweekly,,2026-01-29,,
+1374,6278,monthly,,2026-01-29,,
+1375,939,monthly,,2026-01-30,,
+1376,4218,biweekly,,2026-01-30,,
+1377,1667,monthly,,2026-01-31,,
+1378,2509,monthly,,2026-02-02,,
+1379,4158,monthly,,2026-02-02,2026-03-29,too expensive
+1380,6641,monthly,,2026-02-02,,
+1381,5245,monthly,,2026-02-03,,
+1382,6835,monthly,,2026-02-03,,
+1383,3833,biweekly,,2026-02-04,,
+1384,4438,monthly,,2026-02-04,,
+1385,5823,monthly,,2026-02-04,,
+1386,5698,monthly,,2026-02-05,,
+1387,4742,monthly,,2026-02-06,2026-03-01,quality
+1388,5309,monthly,,2026-02-07,,
+1389,17,monthly,,2026-02-09,,
+1390,3781,biweekly,,2026-02-09,2026-04-08,moving
+1391,6756,biweekly,,2026-02-09,,
+1392,1653,monthly,,2026-02-10,,
+1393,1743,monthly,,2026-02-10,,
+1394,4650,monthly,,2026-02-11,,
+1395,5868,monthly,,2026-02-11,,
+1396,166,monthly,,2026-02-12,,
+1397,2034,biweekly,,2026-02-12,,
+1398,4109,biweekly,,2026-02-12,2026-05-09,moving
+1399,1376,monthly,,2026-02-13,,
+1400,2475,monthly,,2026-02-15,2026-05-06,other
+1401,632,monthly,,2026-02-16,,
+1402,656,monthly,,2026-02-16,,
+1403,4225,monthly,,2026-02-16,,
+1404,2304,monthly,,2026-02-17,,
+1405,3303,monthly,,2026-02-17,,
+1406,4706,monthly,,2026-02-17,,
+1407,2234,monthly,,2026-02-18,,
+1408,2338,monthly,,2026-02-18,2026-05-13,quality
+1409,4708,monthly,,2026-02-18,,
+1410,4884,biweekly,,2026-02-18,,
+1411,6567,biweekly,,2026-02-18,,
+1412,2531,monthly,,2026-02-19,2026-03-13,switched brands
+1413,2616,monthly,,2026-02-19,,
+1414,6463,biweekly,,2026-02-19,2026-03-13,quality
+1415,1156,monthly,,2026-02-20,,
+1416,1654,monthly,,2026-02-20,,
+1417,724,biweekly,,2026-02-21,2026-06-13,switched brands
+1418,3562,biweekly,,2026-02-21,2026-05-16,quality
+1419,4515,monthly,,2026-02-21,,
+1420,267,monthly,,2026-02-22,2026-06-22,too much coffee
+1421,6923,monthly,,2026-02-22,2026-04-13,other
+1422,3744,biweekly,,2026-02-23,,
+1423,4918,monthly,,2026-02-23,,
+1424,1289,monthly,,2026-02-24,2026-03-23,too much coffee
+1425,2055,biweekly,,2026-02-25,,
+1426,2096,monthly,,2026-02-27,2026-04-18,other
+1427,5151,monthly,,2026-02-28,2026-05-27,moving
+1428,816,monthly,,2026-03-01,,
+1429,4354,monthly,,2026-03-01,,
+1430,1093,monthly,,2026-03-02,,
+1431,2255,monthly,,2026-03-02,,
+1432,5307,monthly,,2026-03-02,,
+1433,1431,monthly,,2026-03-05,,
+1434,3429,monthly,,2026-03-05,2026-05-02,too expensive
+1435,5912,monthly,,2026-03-05,,
+1436,1031,monthly,,2026-03-06,,
+1437,2811,monthly,,2026-03-06,,
+1438,5564,monthly,,2026-03-06,,
+1439,2975,monthly,,2026-03-07,,
+1440,4436,monthly,,2026-03-07,,
+1441,5057,monthly,,2026-03-07,,
+1442,3094,monthly,,2026-03-08,,
+1443,796,monthly,,2026-03-09,,
+1444,4486,monthly,,2026-03-09,,
+1445,704,biweekly,,2026-03-11,,
+1446,6165,monthly,,2026-03-11,,
+1447,3356,monthly,,2026-03-12,,
+1448,491,biweekly,,2026-03-13,,
+1449,1558,monthly,,2026-03-14,,
+1450,278,monthly,,2026-03-15,,
+1451,2587,monthly,,2026-03-15,,
+1452,4142,monthly,,2026-03-15,2026-05-08,switched brands
+1453,6498,biweekly,,2026-03-15,,
+1454,1122,monthly,,2026-03-16,,
+1455,4077,monthly,,2026-03-16,,
+1456,5954,monthly,,2026-03-16,,
+1457,381,monthly,,2026-03-17,,
+1458,440,biweekly,,2026-03-17,,
+1459,1870,monthly,,2026-03-18,,
+1460,5848,biweekly,,2026-03-19,,
+1461,6044,monthly,,2026-03-19,,
+1462,1422,monthly,,2026-03-20,,
+1463,1508,monthly,,2026-03-20,,
+1464,2225,monthly,,2026-03-20,,
+1465,2381,biweekly,,2026-03-20,,
+1466,6099,monthly,,2026-03-20,,
+1467,4342,monthly,,2026-03-22,,
+1468,3828,biweekly,,2026-03-23,,
+1469,5895,monthly,,2026-03-23,,
+1470,6658,monthly,,2026-03-23,,
+1471,2101,monthly,,2026-03-26,2026-06-26,too much coffee
+1472,3689,monthly,,2026-03-26,,
+1473,4580,monthly,,2026-03-26,,
+1474,5774,monthly,,2026-03-26,2026-06-25,too much coffee
+1475,2320,monthly,,2026-03-27,,
+1476,610,monthly,,2026-03-29,,
+1477,631,monthly,,2026-03-29,,
+1478,4495,monthly,,2026-03-29,,
+1479,1623,monthly,,2026-03-31,2026-06-27,moving
+1480,3693,monthly,,2026-03-31,,
+1481,1854,biweekly,,2026-04-01,,
+1482,6290,monthly,,2026-04-01,,
+1483,6369,monthly,,2026-04-01,,
+1484,6900,monthly,,2026-04-02,,
+1485,4056,monthly,,2026-04-03,,
+1486,6623,monthly,,2026-04-03,2026-06-27,switched brands
+1487,4295,monthly,,2026-04-04,,
+1488,6065,biweekly,,2026-04-04,,
+1489,6566,monthly,,2026-04-04,,
+1490,3832,monthly,,2026-04-05,,
+1491,5593,monthly,,2026-04-05,,
+1492,6942,monthly,,2026-04-05,,
+1493,2214,monthly,,2026-04-07,,
+1494,2855,monthly,,2026-04-07,,
+1495,5500,monthly,,2026-04-07,,
+1496,1668,biweekly,,2026-04-08,,
+1497,5331,monthly,,2026-04-08,,
+1498,1749,monthly,,2026-04-09,,
+1499,5255,monthly,,2026-04-09,,
+1500,1106,biweekly,,2026-04-10,,
+1501,2775,monthly,,2026-04-10,,
+1502,3960,monthly,,2026-04-10,,
+1503,2218,monthly,,2026-04-11,,
+1504,2559,monthly,,2026-04-11,,
+1505,3013,biweekly,,2026-04-12,,
+1506,3887,monthly,,2026-04-12,,
+1507,4934,monthly,,2026-04-12,,
+1508,5974,monthly,,2026-04-12,,
+1509,6949,monthly,,2026-04-12,,
+1510,5215,biweekly,,2026-04-13,,
+1511,4859,monthly,,2026-04-14,,
+1512,5064,monthly,,2026-04-15,,
+1513,6757,monthly,,2026-04-15,,
+1514,745,monthly,,2026-04-18,2026-06-18,too much coffee
+1515,1765,monthly,,2026-04-18,,
+1516,2470,biweekly,,2026-04-18,2026-05-15,too expensive
+1517,5007,monthly,,2026-04-19,,
+1518,5710,monthly,,2026-04-19,,
+1519,147,monthly,,2026-04-20,2026-05-16,too expensive
+1520,1810,biweekly,,2026-04-20,,
+1521,2595,monthly,,2026-04-20,,
+1522,1321,biweekly,,2026-04-21,,
+1523,4063,monthly,,2026-04-21,,
+1524,4872,monthly,,2026-04-21,,
+1525,5472,monthly,,2026-04-21,,
+1526,5809,biweekly,,2026-04-22,,
+1527,4191,monthly,,2026-04-23,,
+1528,6158,monthly,,2026-04-23,2026-06-21,moving
+1529,87,biweekly,,2026-04-24,,
+1530,1308,monthly,,2026-04-24,,
+1531,3172,monthly,,2026-04-25,,
+1532,3455,biweekly,,2026-04-25,,
+1533,229,biweekly,,2026-04-26,,
+1534,2168,monthly,,2026-04-26,,
+1535,3323,monthly,,2026-04-26,,
+1536,2801,biweekly,,2026-04-29,,
+1537,1007,biweekly,,2026-04-30,,
+1538,3919,monthly,,2026-05-01,,
+1539,6155,monthly,,2026-05-01,,
+1540,6597,monthly,,2026-05-01,,
+1541,3500,monthly,,2026-05-02,,
+1542,4971,monthly,,2026-05-02,,
+1543,1204,monthly,,2026-05-04,,
+1544,3140,monthly,,2026-05-04,,
+1545,6738,monthly,,2026-05-06,,
+1546,3544,monthly,,2026-05-07,,
+1547,1726,monthly,,2026-05-08,,
+1548,2728,monthly,,2026-05-09,,
+1549,2829,monthly,,2026-05-09,,
+1550,4916,monthly,,2026-05-09,,
+1551,6163,monthly,,2026-05-09,,
+1552,6539,monthly,,2026-05-09,,
+1553,6814,monthly,,2026-05-10,,
+1554,2282,biweekly,,2026-05-12,,
+1555,3100,monthly,,2026-05-12,,
+1556,4456,biweekly,,2026-05-12,,
+1557,4976,biweekly,,2026-05-12,,
+1558,705,monthly,,2026-05-13,2026-06-06,switched brands
+1559,884,biweekly,,2026-05-14,,
+1560,1601,biweekly,,2026-05-15,,
+1561,186,monthly,,2026-05-16,,
+1562,3047,biweekly,,2026-05-16,,
+1563,5620,biweekly,,2026-05-16,,
+1564,6607,monthly,,2026-05-16,,
+1565,1244,monthly,,2026-05-17,,
+1566,268,monthly,,2026-05-18,,
+1567,4327,monthly,,2026-05-18,,
+1568,5612,biweekly,,2026-05-18,,
+1569,6564,biweekly,,2026-05-18,,
+1570,6533,monthly,,2026-05-19,,
+1571,2685,monthly,,2026-05-21,,
+1572,4756,monthly,,2026-05-21,,
+1573,4764,monthly,,2026-05-21,2026-06-18,too expensive
+1574,68,biweekly,,2026-05-22,,
+1575,5838,monthly,,2026-05-22,,
+1576,845,biweekly,,2026-05-23,,
+1577,985,monthly,,2026-05-23,,
+1578,5314,monthly,,2026-05-24,,
+1579,5967,monthly,,2026-05-24,,
+1580,2325,monthly,,2026-05-25,,
+1581,5737,monthly,,2026-05-26,,
+1582,1342,monthly,,2026-05-27,,
+1583,5482,monthly,,2026-05-27,,
+1584,619,monthly,,2026-05-28,,
+1585,1418,biweekly,,2026-05-28,,
+1586,1687,biweekly,,2026-05-28,,
+1587,2732,monthly,,2026-05-28,,
+1588,433,monthly,,2026-05-29,,
+1589,722,monthly,,2026-05-29,,
+1590,1970,monthly,,2026-05-29,,
+1591,443,monthly,,2026-05-30,,
+1592,876,monthly,,2026-05-30,,
+1593,2376,biweekly,,2026-05-30,,
+1594,5258,biweekly,,2026-05-30,,
+1595,2523,biweekly,,2026-05-31,,
+1596,1154,monthly,,2026-06-02,,
+1597,4761,monthly,,2026-06-02,,
+1598,5118,monthly,,2026-06-02,,
+1599,5959,monthly,,2026-06-02,,
+1600,6208,monthly,,2026-06-02,,
+1601,6263,monthly,,2026-06-02,2026-06-24,switched brands
+1602,6939,biweekly,,2026-06-04,,
+1603,84,monthly,,2026-06-05,,
+1604,3282,monthly,,2026-06-05,,
+1605,6808,biweekly,,2026-06-05,,
+1606,287,monthly,,2026-06-06,,
+1607,4368,monthly,,2026-06-07,,
+1608,6003,monthly,,2026-06-08,,
+1609,6494,monthly,,2026-06-08,,
+1610,1025,monthly,,2026-06-09,,
+1611,1686,monthly,,2026-06-09,,
+1612,3028,monthly,,2026-06-09,,
+1613,4669,monthly,,2026-06-09,,
+1614,2390,monthly,,2026-06-10,,
+1615,3783,monthly,,2026-06-10,,
+1616,5599,biweekly,,2026-06-10,,
+1617,4349,biweekly,,2026-06-11,,
+1618,778,monthly,,2026-06-12,,
+1619,3183,monthly,,2026-06-12,,
+1620,5044,monthly,,2026-06-13,,
+1621,24,monthly,,2026-06-14,,
+1622,95,biweekly,,2026-06-15,,
+1623,2040,biweekly,,2026-06-15,,
+1624,3321,monthly,,2026-06-15,,
+1625,4069,biweekly,,2026-06-15,,
+1626,5137,biweekly,,2026-06-15,,
+1627,1751,monthly,,2026-06-16,,
+1628,1902,monthly,,2026-06-16,,
+1629,3812,monthly,,2026-06-17,,
+1630,613,monthly,,2026-06-18,,
+1631,4286,monthly,,2026-06-18,,
+1632,4721,biweekly,,2026-06-18,,
+1633,5926,monthly,,2026-06-18,,
+1634,908,monthly,,2026-06-19,,
+1635,2984,biweekly,,2026-06-19,,
+1636,3255,monthly,,2026-06-19,,
+1637,3838,monthly,,2026-06-19,,
+1638,4102,biweekly,,2026-06-19,,
+1639,4581,biweekly,,2026-06-19,,
+1640,1245,monthly,,2026-06-20,,
+1641,2439,monthly,,2026-06-20,,
+1642,5891,monthly,,2026-06-20,,
+1643,6647,monthly,,2026-06-20,,
+1644,1421,biweekly,,2026-06-21,,
+1645,3424,monthly,,2026-06-21,,
+1646,932,monthly,,2026-06-22,,
+1647,63,biweekly,,2026-06-23,,
+1648,685,biweekly,,2026-06-24,,
+1649,4325,monthly,,2026-06-24,,
+1650,442,biweekly,,2026-06-25,,
+1651,1627,monthly,,2026-06-25,,
+1652,3275,monthly,,2026-06-25,,
