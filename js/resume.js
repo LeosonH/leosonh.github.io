@@ -29,18 +29,16 @@
   $(document).ready(function() {
     const themeToggle = $('#theme-toggle');
     const themeIcon = $('#theme-icon');
-    const body = $('body');
+    const root = $('html');
 
-    // Check for saved theme preference or default to dark mode
-    const currentTheme = localStorage.getItem('theme') || 'dark';
-    body.attr('data-theme', currentTheme);
-    updateThemeIcon(currentTheme);
+    // The initial theme is set by the inline script in <head>
+    updateThemeIcon(root.attr('data-theme'));
 
     themeToggle.on('click', function() {
-      const currentTheme = body.attr('data-theme');
+      const currentTheme = root.attr('data-theme');
       const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
       
-      body.attr('data-theme', newTheme);
+      root.attr('data-theme', newTheme);
       localStorage.setItem('theme', newTheme);
       updateThemeIcon(newTheme);
     });
@@ -69,16 +67,6 @@
         scrollTop: 0
       }, 600, 'easeOutCubic');
     });
-  });
-
-  // Loading Animation
-  $(window).on('load', function() {
-    setTimeout(function() {
-      $('#page-loading').addClass('hidden');
-      setTimeout(function() {
-        $('#page-loading').hide();
-      }, 500);
-    }, 800);
   });
 
   // Enhanced hover effects for resume items

@@ -7,7 +7,7 @@
 
 body {
   font-family: 'Muli', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segue UI Symbol', 'Noto Color Emoji';
-  padding-top: 54px;
+  padding-top: 60px;
   color: var(--text-color);
   background-color: var(--bg-color);
   transition: background-color 0.3s ease, color 0.3s ease;
@@ -114,8 +114,10 @@ p.lead {
     padding: 0.5rem;
   }
   #sideNav .navbar-brand .img-profile {
-    max-width: 10rem;
-    max-height: 10rem;
+    width: 10rem;
+    height: 10rem;
+    object-fit: cover;
+    object-position: top;
     border: 0.5rem solid rgba(255, 255, 255, 0.2);
   }
   #sideNav .navbar-collapse {
@@ -184,7 +186,7 @@ a:hover, a:focus, a:active {
 /* Dark Mode Styles */
 :root {
   --bg-color: #fff;
-  --text-color: #868e96;
+  --text-color: #495057;
   --heading-color: #343a40;
   --primary-color: #BD5D38;
   --primary-hover: #824027;
@@ -238,7 +240,15 @@ a:hover, a:focus, a:active {
   display: flex;
   justify-content: center;
   align-items: center;
-  width: 100%;
+  margin-left: auto;
+  margin-right: 0.75rem;
+}
+
+@media (min-width: 992px) {
+  .theme-toggle-above-profile {
+    width: 100%;
+    margin: 0 0 1rem;
+  }
 }
 
 #theme-toggle {
@@ -337,40 +347,6 @@ html {
     width: 44px;
     height: 44px;
   }
-}
-
-/* Loading Animation */
-.page-loading {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: var(--bg-color);
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  z-index: 9999;
-  transition: opacity 0.5s ease;
-}
-
-.page-loading.hidden {
-  opacity: 0;
-  pointer-events: none;
-}
-
-.loader {
-  border: 3px solid var(--border-color);
-  border-top: 3px solid var(--primary-color);
-  border-radius: 50%;
-  width: 40px;
-  height: 40px;
-  animation: spin 1s linear infinite;
-}
-
-@keyframes spin {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
 }
 
 /* Back to Top Button */

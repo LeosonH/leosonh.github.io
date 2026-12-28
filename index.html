@@ -5,11 +5,20 @@
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="Leoson Hoay - Data Scientist, AI Engineer, and Venture Capital Consultant specializing in AI Deployment, machine learning, and public health analytics. MS Computer Science from Georgia Tech, MA Computational Social Science from University of Chicago.">
+  <meta name="description" content="Leoson Hoay - Data Scientist, AI Engineer, and Consultant specializing in AI deployment, machine learning, and public health analytics. MS Computer Science from Georgia Tech, MA Computational Social Science from University of Chicago.">
   <meta name="author" content="Leoson Hoay">
   <meta name="keywords" content="data science, analytics engineer, machine learning, causal inference, computational social science, public health, consultant, computer vision, NLP">
 
   <title>Leoson Hoay - Data Scientist &amp; AI Engineer</title>
+
+  <!-- Set the theme before first paint to avoid a flash of the wrong one -->
+  <script>
+    (function() {
+      var theme = 'dark';
+      try { theme = localStorage.getItem('theme') || theme; } catch (e) {}
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
@@ -18,14 +27,14 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://leosonh.github.io/">
   <meta property="og:title" content="Leoson Hoay - Data Scientist &amp; AI Engineer">
-  <meta property="og:description" content="Data Scientist, Solutions Architect, and Consultant specializing in AI Deployment, machine learning, and public health analytics. MS Computer Science from Georgia Tech, MA Computational Social Science from University of Chicago.">
+  <meta property="og:description" content="Data Scientist, AI Engineer, and Consultant specializing in AI deployment, machine learning, and public health analytics. MS Computer Science from Georgia Tech, MA Computational Social Science from University of Chicago.">
   <meta property="og:image" content="https://leosonh.github.io/img/profile.png">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://leosonh.github.io/">
   <meta name="twitter:title" content="Leoson Hoay - Data Scientist &amp; AI Engineer">
-  <meta name="twitter:description" content="Data Scientist, Analytics Engineer, and Consultant specializing in causal inference, machine learning, and public health analytics. MS Computer Science from Georgia Tech, MA Computational Social Science from University of Chicago.">
+  <meta name="twitter:description" content="Data Scientist, AI Engineer, and Consultant specializing in AI deployment, machine learning, and public health analytics. MS Computer Science from Georgia Tech, MA Computational Social Science from University of Chicago.">
   <meta name="twitter:image" content="https://leosonh.github.io/img/profile.png">
 
   <!-- Bootstrap core CSS -->
@@ -42,11 +51,6 @@
 
 <body id="page-top">
 
-  <!-- Loading Animation -->
-  <div class="page-loading" id="page-loading">
-    <div class="loader"></div>
-  </div>
-
   <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
     <a class="navbar-brand js-scroll-trigger" href="#page-top">
       <span class="d-block d-lg-none">Leoson Hoay</span>
@@ -55,12 +59,12 @@
       </span>
     </a>
     <!-- Dark Mode Toggle - Above Profile -->
-    <div class="theme-toggle-above-profile mb-3 d-none d-lg-block">
+    <div class="theme-toggle-above-profile">
       <button id="theme-toggle" class="btn btn-outline-light btn-sm" aria-label="Toggle dark mode">
         <i class="fas fa-moon" id="theme-icon"></i>
       </button>
     </div>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
@@ -100,7 +104,7 @@
         <div class="subheading mb-5">United States · Singapore · Australia · 
           <a href="mailto:leoson@uchicago.edu">leoson@uchicago.edu</a>
         </div>
-        <p class="lead mb-5">My career has been neither straight nor narrow, bridging the lines between between computer
+        <p class="lead mb-5">My career has been neither straight nor narrow, bridging the lines between computer
         science, social sciences, and the humanities. I am passionate about leveraging advances in technology to solve human problems.<br><br> 
 		I am always up for a chat about why the gradient keeps disappearing in your model, <a href = "https://penntoday.upenn.edu/spotlights/shakespeare-and-his-co-authors-told-penn-engineers" target="_blank" rel="noopener noreferrer">how researchers 
 		used text analysis to assert that Shakespeare was not a single author</a>, and the metrics I used to rank
@@ -378,6 +382,18 @@
       <div class="w-100">
         <h2 class="mb-5">Projects</h2>
         <ul>
+          <li>
+            <a href="sql-casebook/">Lion Coffee SQL Casebook</a><br>
+            An interactive PostgreSQL practice app I built for data science mentees, with four business scenarios and 16 auto-checked tasks. Postgres runs entirely in the browser through WebAssembly.
+          <br><br></li>
+          <li>
+            <a href="python-casebook/">Lion Coffee Python Casebook</a><br>
+            Nine short analyses that run without errors but give the wrong answer, covering pandas, A/B testing, and matplotlib. Learners find and fix each bug, and the app checks the fix in the browser.
+          <br><br></li>
+          <li>
+            <a href="PSAP_3d.html">PSAP Jurisdiction Statistics in 3D</a><br>
+            An interactive 3D chart for exploring 911 call center (PSAP) jurisdictions, comparing income, traffic volume, population density, and rural area across a sample of 84 U.S. counties.
+          <br><br></li>
 		  <li>
             <a href = "https://www.youtube.com/watch?v=ulFMJaeAsiw" target="_blank" rel="noopener noreferrer">COVID-19 Prediction using CT Scans</a><br>
 			A project that used machine learning models to predict COVID-19 diagnoses using CT Scan image data. This project was completed in collaboration with Fiona Fan as part of the requirements for
@@ -389,7 +405,7 @@
 			public safety—in collaboration with advocates and elected leaders via virtual roundtables and working groups—to examine America's 911 system.<br><br> </li>
           <li>
             <a href = "https://nbviewer.jupyter.org/github/LeosonH/folium-primer/blob/master/folium_primer.ipynb" target="_blank" rel="noopener noreferrer">A Primer to Folium: A Python Library for Simple Geospatial Visualizations</a><br>
-			A lesson I created as part of a Python workshop for beginners. This notebook explores a simple use case for Chloropleth maps in the Folium library, with a sample 
+			A lesson I created as part of a Python workshop for beginners. This notebook explores a simple use case for choropleth maps in the Folium library, with a sample 
 			dataset of chess grandmasters. It also briefly visits the topics of web scraping and connecting to a database (MongoDB).<br><br> </li>
           <li>
             <a href = "https://leosonh.github.io/mandelbrot-viz/mandelbrot.html">Visualizing the Mandelbrot Set in JavaScript and Canvas</a>
